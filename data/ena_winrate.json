@@ -1,6 +1,6 @@
 {
- "generated_at": 1796019303,
- "generated_str": "11-30 14:15",
+ "generated_at": 1796022903,
+ "generated_str": "11-30 15:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -59,7 +59,7 @@
    "q": 8,
    "r1h": -0.050473,
    "r4h": 0.078864,
-   "r24h": null
+   "r24h": -0.037855
   },
   {
    "sym": "PARTI",
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1796018702000,
+  "updated": 1796022302843,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
