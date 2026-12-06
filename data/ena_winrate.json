@@ -1,6 +1,6 @@
 {
- "generated_at": 1796519703,
- "generated_str": "12-06 09:15",
+ "generated_at": 1796523303,
+ "generated_str": "12-06 10:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,7 +22,7 @@
    "avg24h": 1.98
   },
   "PRE_ENTRY": {
-   "n": 743,
+   "n": 744,
    "rate1h": 43,
    "avg1h": -0.26,
    "rate4h": 43,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "GRAM",
+   "type": "PRE_ENTRY",
+   "ts": 1796517171,
+   "px": 0.78,
+   "q": 8.5,
+   "r1h": -0.002564,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "QTUM",
    "type": "PRE_ENTRY",
@@ -330,20 +340,10 @@
    "r1h": -0.020933,
    "r4h": -0.063952,
    "r24h": -0.071442
-  },
-  {
-   "sym": "PROM",
-   "type": "PRE_ENTRY",
-   "ts": 1795650656,
-   "px": 5.236,
-   "q": 9.5,
-   "r1h": 0.009549,
-   "r4h": -0.06016,
-   "r24h": -0.064362
   }
  ],
  "replay": {
-  "updated": 1796519104054,
+  "updated": 1796522704468,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 553,
+    "n": 554,
     "winRate": 43,
     "avgR": -0.02,
     "avgMfe": 0.34,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "GRAM",
+    "type": "PRE_ENTRY",
+    "ts": 1796517171,
+    "q": 8.5,
+    "entry": 0.78,
+    "sl": 0.748357,
+    "riskPct": 4.1,
+    "tp1": 0.811643,
+    "tp2": 0.843286,
+    "exit": 0.779,
+    "exitReason": "到期平仓 -0.03R",
+    "holdBars": 6,
+    "mfeR": 0.06,
+    "maeR": -0.22,
+    "maxR": 0.06,
+    "finalR": -0.03
+   },
    {
     "sym": "QTUM",
     "type": "PRE_ENTRY",
@@ -481,24 +499,6 @@
     "maeR": -0.46,
     "maxR": 0.14,
     "finalR": -0.28
-   },
-   {
-    "sym": "SKY",
-    "type": "PRE_ENTRY",
-    "ts": 1795746895,
-    "q": 9,
-    "entry": 0.04811,
-    "sl": 0.045015,
-    "riskPct": 6.4,
-    "tp1": 0.051205,
-    "tp2": 0.054301,
-    "exit": 0.04719,
-    "exitReason": "到期平仓 -0.30R",
-    "holdBars": 6,
-    "mfeR": 0.69,
-    "maeR": -0.34,
-    "maxR": 0.69,
-    "finalR": -0.3
    }
   ]
  }
