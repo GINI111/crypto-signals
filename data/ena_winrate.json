@@ -1,6 +1,6 @@
 {
- "generated_at": 1796544903,
- "generated_str": "12-06 16:15",
+ "generated_at": 1796548504,
+ "generated_str": "12-06 17:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1796544303593,
+  "updated": 1796547903650,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,12 +363,12 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 556,
+    "n": 557,
     "winRate": 43,
     "avgR": -0.02,
     "avgMfe": 0.34,
     "avgMae": -0.32,
-    "avgHoldMin": 115
+    "avgHoldMin": 114
    },
    "RETEST": {
     "n": 16,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "PEPE",
+    "type": "PRE_ENTRY",
+    "ts": 1796540424,
+    "q": 9,
+    "entry": 3e-06,
+    "sl": 3e-06,
+    "riskPct": 6,
+    "tp1": 3e-06,
+    "tp2": 4e-06,
+    "exit": 3e-06,
+    "exitReason": "止损 +InfinityR",
+    "holdBars": 2,
+    "mfeR": null,
+    "maeR": 0,
+    "maxR": null,
+    "finalR": null
+   },
    {
     "sym": "ZK",
     "type": "PRE_ENTRY",
@@ -481,12 +499,6 @@
     "maeR": -0.64,
     "maxR": 0.29,
     "finalR": 0
-   },
-   {
-    "sym": "PARTI",
-    "type": "PRE_ENTRY",
-    "ts": 1795924985,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
