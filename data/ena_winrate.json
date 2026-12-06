@@ -1,6 +1,6 @@
 {
- "generated_at": 1796530503,
- "generated_str": "12-06 12:15",
+ "generated_at": 1796534103,
+ "generated_str": "12-06 13:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -78,7 +78,7 @@
    "px": 0.78,
    "q": 8.5,
    "r1h": -0.002564,
-   "r4h": null,
+   "r4h": -0.011538,
    "r24h": null
   },
   {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1796529902862,
+  "updated": 1796533502114,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
