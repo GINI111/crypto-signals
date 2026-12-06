@@ -1,6 +1,6 @@
 {
- "generated_at": 1796559302,
- "generated_str": "12-06 20:15",
+ "generated_at": 1796562903,
+ "generated_str": "12-06 21:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -26,7 +26,7 @@
    "rate1h": 43,
    "avg1h": -0.26,
    "rate4h": 43,
-   "avg4h": -0.51,
+   "avg4h": -0.5,
    "rate24h": 41,
    "avg24h": -1.2
   },
@@ -68,7 +68,7 @@
    "px": 3.15e-06,
    "q": 9.5,
    "r1h": 0.006349,
-   "r4h": null,
+   "r4h": 0.104762,
    "r24h": null
   },
   {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1796558704025,
+  "updated": 1796562304808,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,11 +363,11 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 558,
+    "n": 560,
     "winRate": 43,
     "avgR": -0.02,
     "avgMfe": 0.34,
-    "avgMae": -0.32,
+    "avgMae": -0.31,
     "avgHoldMin": 114
    },
    "RETEST": {
@@ -380,6 +380,42 @@
    }
   },
   "last": [
+   {
+    "sym": "BCH",
+    "type": "PRE_ENTRY",
+    "ts": 1796554862,
+    "q": 8.5,
+    "entry": 173.1,
+    "sl": 161.185714,
+    "riskPct": 6.9,
+    "tp1": 185.014286,
+    "tp2": 196.928571,
+    "exit": 174.8,
+    "exitReason": "到期平仓 +0.14R",
+    "holdBars": 6,
+    "mfeR": 0.24,
+    "maeR": -0.19,
+    "maxR": 0.24,
+    "finalR": 0.14
+   },
+   {
+    "sym": "AAVE",
+    "type": "PRE_ENTRY",
+    "ts": 1796554860,
+    "q": 9,
+    "entry": 81.97,
+    "sl": 76.832857,
+    "riskPct": 6.3,
+    "tp1": 87.107143,
+    "tp2": 92.244286,
+    "exit": 85.25,
+    "exitReason": "到期平仓 +0.64R",
+    "holdBars": 6,
+    "mfeR": 0.72,
+    "maeR": -0.06,
+    "maxR": 0.72,
+    "finalR": 0.64
+   },
    {
     "sym": "PEPE",
     "type": "PRE_ENTRY",
@@ -475,30 +511,6 @@
     "maeR": -0.22,
     "maxR": 0.06,
     "finalR": -0.03
-   },
-   {
-    "sym": "QTUM",
-    "type": "PRE_ENTRY",
-    "ts": 1796089676,
-    "q": 8.5,
-    "entry": 0.709,
-    "sl": 0.643464,
-    "riskPct": 9.2,
-    "tp1": 0.774536,
-    "tp2": 0.840071,
-    "exit": 0.679,
-    "exitReason": "到期平仓 -0.46R",
-    "holdBars": 5,
-    "mfeR": 0,
-    "maeR": -0.5,
-    "maxR": 0,
-    "finalR": -0.46
-   },
-   {
-    "sym": "THE",
-    "type": "PRE_ENTRY",
-    "ts": 1795961654,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
