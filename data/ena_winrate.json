@@ -1,6 +1,6 @@
 {
- "generated_at": 1796591704,
- "generated_str": "12-07 05:15",
+ "generated_at": 1796595302,
+ "generated_str": "12-07 06:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,11 +22,11 @@
    "avg24h": 1.98
   },
   "PRE_ENTRY": {
-   "n": 795,
-   "rate1h": 44,
+   "n": 796,
+   "rate1h": 43,
    "avg1h": -0.25,
    "rate4h": 44,
-   "avg4h": -0.45,
+   "avg4h": -0.44,
    "rate24h": 41,
    "avg24h": -1.2
   },
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "PEPE",
+   "type": "PRE_ENTRY",
+   "ts": 1796588390,
+   "px": 3.5e-06,
+   "q": 9.5,
+   "r1h": 0.0,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "PUMP",
    "type": "PRE_ENTRY",
@@ -88,7 +98,7 @@
    "px": 3.5e-06,
    "q": 9.5,
    "r1h": 0.005714,
-   "r4h": null,
+   "r4h": 0.0,
    "r24h": null
   },
   {
@@ -98,7 +108,7 @@
    "px": 176.2,
    "q": 9,
    "r1h": 0.002838,
-   "r4h": null,
+   "r4h": 0.023837,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": 0.008951,
    "r4h": 0.024147,
    "r24h": null
-  },
-  {
-   "sym": "WBTC",
-   "type": "PRE_ENTRY",
-   "ts": 1796566250,
-   "px": 46063.15,
-   "q": 8.5,
-   "r1h": 0.000595,
-   "r4h": 0.00743,
-   "r24h": null
   }
  ],
  "replay": {
-  "updated": 1796591104712,
+  "updated": 1796594704080,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 602,
+    "n": 603,
     "winRate": 44,
     "avgR": -0.01,
     "avgMfe": 0.33,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "PEPE",
+    "type": "PRE_ENTRY",
+    "ts": 1796588390,
+    "q": 9.5,
+    "entry": 3e-06,
+    "sl": 3e-06,
+    "riskPct": 3.5,
+    "tp1": 4e-06,
+    "tp2": 4e-06,
+    "exit": 4e-06,
+    "exitReason": "到期平仓 +InfinityR",
+    "holdBars": 5,
+    "mfeR": null,
+    "maeR": 0,
+    "maxR": null,
+    "finalR": null
+   },
    {
     "sym": "PUMP",
     "type": "PRE_ENTRY",
@@ -493,24 +511,6 @@
     "maeR": -0.15,
     "maxR": 0,
     "finalR": -0.05
-   },
-   {
-    "sym": "DOGE",
-    "type": "PRE_ENTRY",
-    "ts": 1796576799,
-    "q": 9.5,
-    "entry": 0.04924,
-    "sl": 0.045763,
-    "riskPct": 7.1,
-    "tp1": 0.052717,
-    "tp2": 0.056194,
-    "exit": 0.04914,
-    "exitReason": "到期平仓 -0.03R",
-    "holdBars": 6,
-    "mfeR": 0.05,
-    "maeR": -0.14,
-    "maxR": 0.05,
-    "finalR": -0.03
    }
   ]
  }
