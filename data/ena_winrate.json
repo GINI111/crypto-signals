@@ -1,6 +1,6 @@
 {
- "generated_at": 1796642103,
- "generated_str": "12-07 19:15",
+ "generated_at": 1796645704,
+ "generated_str": "12-07 20:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,9 +22,9 @@
    "avg24h": 1.98
   },
   "PRE_ENTRY": {
-   "n": 810,
+   "n": 811,
    "rate1h": 43,
-   "avg1h": -0.25,
+   "avg1h": -0.24,
    "rate4h": 44,
    "avg4h": -0.43,
    "rate24h": 41,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "ESP",
+   "type": "PRE_ENTRY",
+   "ts": 1796638869,
+   "px": 0.1156,
+   "q": 8.5,
+   "r1h": 0.036678,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "WBTC",
    "type": "PRE_ENTRY",
@@ -98,7 +108,7 @@
    "px": 3.67e-06,
    "q": 8.5,
    "r1h": 0.040872,
-   "r4h": null,
+   "r4h": 0.0,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": -0.022215,
    "r4h": -0.013263,
    "r24h": null
-  },
-  {
-   "sym": "XRP",
-   "type": "PRE_ENTRY",
-   "ts": 1796573301,
-   "px": 0.7791,
-   "q": 8.5,
-   "r1h": -0.0086,
-   "r4h": 0.001155,
-   "r24h": null
   }
  ],
  "replay": {
-  "updated": 1796641503765,
+  "updated": 1796645104022,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -380,6 +380,12 @@
    }
   },
   "last": [
+   {
+    "sym": "ESP",
+    "type": "PRE_ENTRY",
+    "ts": 1796638869,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
    {
     "sym": "WBTC",
     "type": "PRE_ENTRY",
@@ -493,24 +499,6 @@
     "maeR": -0.21,
     "maxR": 0.12,
     "finalR": 0.11
-   },
-   {
-    "sym": "WBTC",
-    "type": "PRE_ENTRY",
-    "ts": 1796627087,
-    "q": 8.5,
-    "entry": 48271.77,
-    "sl": 45790.5,
-    "riskPct": 5.1,
-    "tp1": 50753.04,
-    "tp2": 53234.31,
-    "exit": 48580.01,
-    "exitReason": "到期平仓 +0.12R",
-    "holdBars": 6,
-    "mfeR": 0.14,
-    "maeR": -0.19,
-    "maxR": 0.14,
-    "finalR": 0.12
    }
   ]
  }
