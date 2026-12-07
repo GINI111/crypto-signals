@@ -1,6 +1,6 @@
 {
- "generated_at": 1796598903,
- "generated_str": "12-07 07:15",
+ "generated_at": 1796602503,
+ "generated_str": "12-07 08:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,7 +22,7 @@
    "avg24h": 1.98
   },
   "PRE_ENTRY": {
-   "n": 798,
+   "n": 799,
    "rate1h": 43,
    "avg1h": -0.25,
    "rate4h": 44,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "PEPE",
+   "type": "PRE_ENTRY",
+   "ts": 1796596269,
+   "px": 3.53e-06,
+   "q": 8.5,
+   "r1h": -0.002833,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "LTC",
    "type": "PRE_ENTRY",
@@ -78,7 +88,7 @@
    "px": 0.002376,
    "q": 8.5,
    "r1h": 0.005471,
-   "r4h": null,
+   "r4h": -0.003367,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": 0.010139,
    "r4h": -0.00338,
    "r24h": null
-  },
-  {
-   "sym": "NEAR",
-   "type": "PRE_ENTRY",
-   "ts": 1796567484,
-   "px": 2.963,
-   "q": 9,
-   "r1h": 0.005062,
-   "r4h": 0.004725,
-   "r24h": null
   }
  ],
  "replay": {
-  "updated": 1796598303941,
+  "updated": 1796601904858,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,11 +363,11 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 605,
+    "n": 606,
     "winRate": 44,
-    "avgR": -0.01,
+    "avgR": null,
     "avgMfe": 0.33,
-    "avgMae": -0.3,
+    "avgMae": null,
     "avgHoldMin": 112
    },
    "RETEST": {
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "PEPE",
+    "type": "PRE_ENTRY",
+    "ts": 1796596269,
+    "q": 8.5,
+    "entry": 4e-06,
+    "sl": 3e-06,
+    "riskPct": 2.5,
+    "tp1": 4e-06,
+    "tp2": 4e-06,
+    "exit": 4e-06,
+    "exitReason": "到期平仓 -InfinityR",
+    "holdBars": 6,
+    "mfeR": 0,
+    "maeR": null,
+    "maxR": 0,
+    "finalR": null
+   },
    {
     "sym": "LTC",
     "type": "PRE_ENTRY",
@@ -505,12 +523,6 @@
     "maeR": -0.21,
     "maxR": 0.09,
     "finalR": 0.06
-   },
-   {
-    "sym": "PEPE",
-    "type": "PRE_ENTRY",
-    "ts": 1796578857,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
