@@ -1,6 +1,6 @@
 {
- "generated_at": 1796627704,
- "generated_str": "12-07 15:15",
+ "generated_at": 1796631304,
+ "generated_str": "12-07 16:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,7 +22,7 @@
    "avg24h": 1.98
   },
   "PRE_ENTRY": {
-   "n": 803,
+   "n": 805,
    "rate1h": 43,
    "avg1h": -0.25,
    "rate4h": 44,
@@ -41,6 +41,26 @@
   }
  },
  "recent": [
+  {
+   "sym": "BTC",
+   "type": "PRE_ENTRY",
+   "ts": 1796627276,
+   "px": 48280.16,
+   "q": 8.5,
+   "r1h": -0.002885,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "WBTC",
+   "type": "PRE_ENTRY",
+   "ts": 1796627087,
+   "px": 48271.77,
+   "q": 8.5,
+   "r1h": -0.001307,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "LTC",
    "type": "PRE_ENTRY",
@@ -320,30 +340,10 @@
    "r1h": 0.01232,
    "r4h": 0.004539,
    "r24h": null
-  },
-  {
-   "sym": "TAO",
-   "type": "PRE_ENTRY",
-   "ts": 1796570203,
-   "px": 155.6,
-   "q": 9.5,
-   "r1h": 0.01671,
-   "r4h": 0.016067,
-   "r24h": null
-  },
-  {
-   "sym": "UNI",
-   "type": "PRE_ENTRY",
-   "ts": 1796568328,
-   "px": 4.043,
-   "q": 9.5,
-   "r1h": 0.000742,
-   "r4h": -0.002721,
-   "r24h": null
   }
  ],
  "replay": {
-  "updated": 1796627102415,
+  "updated": 1796630704425,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
