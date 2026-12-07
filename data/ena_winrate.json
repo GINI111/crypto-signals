@@ -1,6 +1,6 @@
 {
- "generated_at": 1796634903,
- "generated_str": "12-07 17:15",
+ "generated_at": 1796638503,
+ "generated_str": "12-07 18:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -13,20 +13,20 @@
    "avg24h": 11.67
   },
   "RETEST": {
-   "n": 17,
-   "rate1h": 47,
-   "avg1h": 0.15,
+   "n": 18,
+   "rate1h": 50,
+   "avg1h": 0.33,
    "rate4h": 41,
    "avg4h": -1.37,
    "rate24h": 38,
    "avg24h": 1.98
   },
   "PRE_ENTRY": {
-   "n": 806,
+   "n": 808,
    "rate1h": 43,
-   "avg1h": -0.25,
+   "avg1h": -0.24,
    "rate4h": 44,
-   "avg4h": -0.42,
+   "avg4h": -0.43,
    "rate24h": 41,
    "avg24h": -1.14
   },
@@ -41,6 +41,36 @@
   }
  },
  "recent": [
+  {
+   "sym": "ESP",
+   "type": "PRE_ENTRY",
+   "ts": 1796634101,
+   "px": 0.11349,
+   "q": 9,
+   "r1h": 0.036743,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "MUBARAK",
+   "type": "RETEST",
+   "ts": 1796633278,
+   "px": 0.0279,
+   "q": 9,
+   "r1h": 0.033692,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "ETH",
+   "type": "PRE_ENTRY",
+   "ts": 1796632632,
+   "px": 1508.01,
+   "q": 8.5,
+   "r1h": -0.002964,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "PEPE",
    "type": "PRE_ENTRY",
@@ -78,7 +108,7 @@
    "px": 35.87,
    "q": 9.5,
    "r1h": -0.019794,
-   "r4h": null,
+   "r4h": -0.022024,
    "r24h": null
   },
   {
@@ -310,40 +340,10 @@
    "r1h": -0.012283,
    "r4h": -0.01906,
    "r24h": null
-  },
-  {
-   "sym": "PUMP",
-   "type": "PRE_ENTRY",
-   "ts": 1796570836,
-   "px": 0.002352,
-   "q": 8.5,
-   "r1h": -0.006378,
-   "r4h": 0.007653,
-   "r24h": null
-  },
-  {
-   "sym": "BTC",
-   "type": "PRE_ENTRY",
-   "ts": 1796570819,
-   "px": 46676.87,
-   "q": 8.5,
-   "r1h": 0.000278,
-   "r4h": 0.000273,
-   "r24h": null
-  },
-  {
-   "sym": "WBTC",
-   "type": "PRE_ENTRY",
-   "ts": 1796570624,
-   "px": 46321.71,
-   "q": 8.5,
-   "r1h": 0.009258,
-   "r4h": 0.007185,
-   "r24h": null
   }
  ],
  "replay": {
-  "updated": 1796634304219,
+  "updated": 1796637905473,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,23 +363,77 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 612,
+    "n": 614,
     "winRate": 44,
     "avgR": -0.01,
     "avgMfe": 0.33,
     "avgMae": -0.3,
-    "avgHoldMin": 112
+    "avgHoldMin": 111
    },
    "RETEST": {
-    "n": 17,
-    "winRate": 29,
-    "avgR": -0.18,
+    "n": 18,
+    "winRate": 33,
+    "avgR": -0.13,
     "avgMfe": 0.56,
-    "avgMae": -0.59,
-    "avgHoldMin": 148
+    "avgMae": -0.55,
+    "avgHoldMin": 144
    }
   },
   "last": [
+   {
+    "sym": "MUBARAK",
+    "type": "RETEST",
+    "ts": 1796633278,
+    "q": 9,
+    "entry": 0.0279,
+    "sl": 0.026028,
+    "riskPct": 6.7,
+    "tp1": 0.029772,
+    "tp2": 0.031645,
+    "exit": 0.02894,
+    "exitReason": "到期平仓 +0.56R",
+    "holdBars": 5,
+    "mfeR": 0.63,
+    "maeR": 0,
+    "maxR": 0.63,
+    "finalR": 0.56
+   },
+   {
+    "sym": "ETH",
+    "type": "PRE_ENTRY",
+    "ts": 1796632632,
+    "q": 8.5,
+    "entry": 1508.01,
+    "sl": 1421.693929,
+    "riskPct": 5.7,
+    "tp1": 1594.326071,
+    "tp2": 1680.642143,
+    "exit": 1498.69,
+    "exitReason": "到期平仓 -0.11R",
+    "holdBars": 6,
+    "mfeR": 0.12,
+    "maeR": -0.13,
+    "maxR": 0.12,
+    "finalR": -0.11
+   },
+   {
+    "sym": "PEPE",
+    "type": "PRE_ENTRY",
+    "ts": 1796630566,
+    "q": 8.5,
+    "entry": 4e-06,
+    "sl": 3e-06,
+    "riskPct": 5.7,
+    "tp1": 4e-06,
+    "tp2": 4e-06,
+    "exit": 4e-06,
+    "exitReason": "到期平仓 -InfinityR",
+    "holdBars": 6,
+    "mfeR": 0,
+    "maeR": null,
+    "maxR": 0,
+    "finalR": null
+   },
    {
     "sym": "BTC",
     "type": "PRE_ENTRY",
@@ -469,60 +523,6 @@
     "maeR": 0,
     "maxR": 1.4,
     "finalR": 0.84
-   },
-   {
-    "sym": "LTC",
-    "type": "PRE_ENTRY",
-    "ts": 1796604757,
-    "q": 9.5,
-    "entry": 35.15,
-    "sl": 33.583929,
-    "riskPct": 4.5,
-    "tp1": 36.716071,
-    "tp2": 38.282143,
-    "exit": 35.3,
-    "exitReason": "到期平仓 +0.10R",
-    "holdBars": 5,
-    "mfeR": 0.17,
-    "maeR": -0.31,
-    "maxR": 0.17,
-    "finalR": 0.1
-   },
-   {
-    "sym": "PEPE",
-    "type": "PRE_ENTRY",
-    "ts": 1796596269,
-    "q": 8.5,
-    "entry": 4e-06,
-    "sl": 3e-06,
-    "riskPct": 2.5,
-    "tp1": 4e-06,
-    "tp2": 4e-06,
-    "exit": 4e-06,
-    "exitReason": "到期平仓 -InfinityR",
-    "holdBars": 6,
-    "mfeR": 0,
-    "maeR": null,
-    "maxR": 0,
-    "finalR": null
-   },
-   {
-    "sym": "LTC",
-    "type": "PRE_ENTRY",
-    "ts": 1796593175,
-    "q": 9.5,
-    "entry": 34.68,
-    "sl": 32.927143,
-    "riskPct": 5.1,
-    "tp1": 36.432857,
-    "tp2": 38.185714,
-    "exit": 34.26,
-    "exitReason": "到期平仓 -0.24R",
-    "holdBars": 6,
-    "mfeR": 0.05,
-    "maeR": -0.45,
-    "maxR": 0.05,
-    "finalR": -0.24
    }
   ]
  }
