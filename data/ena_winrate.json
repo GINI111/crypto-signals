@@ -1,6 +1,6 @@
 {
- "generated_at": 1796645704,
- "generated_str": "12-07 20:15",
+ "generated_at": 1796649303,
+ "generated_str": "12-07 21:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -16,19 +16,19 @@
    "n": 18,
    "rate1h": 50,
    "avg1h": 0.33,
-   "rate4h": 41,
-   "avg4h": -1.37,
+   "rate4h": 39,
+   "avg4h": -1.46,
    "rate24h": 38,
    "avg24h": 1.98
   },
   "PRE_ENTRY": {
-   "n": 811,
+   "n": 812,
    "rate1h": 43,
    "avg1h": -0.24,
    "rate4h": 44,
-   "avg4h": -0.43,
+   "avg4h": -0.42,
    "rate24h": 41,
-   "avg24h": -1.12
+   "avg24h": -1.11
   },
   "EARLY": {
    "n": 46,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "ESP",
+   "type": "PRE_ENTRY",
+   "ts": 1796642800,
+   "px": 0.11352,
+   "q": 8.5,
+   "r1h": 0.068094,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "ESP",
    "type": "PRE_ENTRY",
@@ -78,7 +88,7 @@
    "px": 0.11349,
    "q": 9,
    "r1h": 0.036743,
-   "r4h": null,
+   "r4h": 0.073839,
    "r24h": null
   },
   {
@@ -88,7 +98,7 @@
    "px": 0.0279,
    "q": 9,
    "r1h": 0.033692,
-   "r4h": null,
+   "r4h": -0.031183,
    "r24h": null
   },
   {
@@ -98,7 +108,7 @@
    "px": 1508.01,
    "q": 8.5,
    "r1h": -0.002964,
-   "r4h": null,
+   "r4h": -0.029018,
    "r24h": null
   },
   {
@@ -108,7 +118,7 @@
    "px": 3.67e-06,
    "q": 8.5,
    "r1h": 0.040872,
-   "r4h": 0.0,
+   "r4h": -0.013624,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": -0.011661,
    "r4h": -0.009162,
    "r24h": null
-  },
-  {
-   "sym": "NEAR",
-   "type": "PRE_ENTRY",
-   "ts": 1796573712,
-   "px": 3.016,
-   "q": 9,
-   "r1h": -0.022215,
-   "r4h": -0.013263,
-   "r24h": null
   }
  ],
  "replay": {
-  "updated": 1796645104022,
+  "updated": 1796648701931,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -380,6 +380,12 @@
    }
   },
   "last": [
+   {
+    "sym": "ESP",
+    "type": "PRE_ENTRY",
+    "ts": 1796642800,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
    {
     "sym": "ESP",
     "type": "PRE_ENTRY",
@@ -481,24 +487,6 @@
     "maeR": null,
     "maxR": 0,
     "finalR": null
-   },
-   {
-    "sym": "BTC",
-    "type": "PRE_ENTRY",
-    "ts": 1796627276,
-    "q": 8.5,
-    "entry": 48280.16,
-    "sl": 45722.366071,
-    "riskPct": 5.3,
-    "tp1": 50837.953929,
-    "tp2": 53395.747857,
-    "exit": 48570.19,
-    "exitReason": "到期平仓 +0.11R",
-    "holdBars": 6,
-    "mfeR": 0.12,
-    "maeR": -0.21,
-    "maxR": 0.12,
-    "finalR": 0.11
    }
   ]
  }
