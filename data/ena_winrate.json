@@ -1,6 +1,6 @@
 {
- "generated_at": 1796724903,
- "generated_str": "12-08 18:15",
+ "generated_at": 1796728503,
+ "generated_str": "12-08 19:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -28,7 +28,7 @@
    "rate4h": 44,
    "avg4h": -0.43,
    "rate24h": 42,
-   "avg24h": -1.04
+   "avg24h": -1.05
   },
   "EARLY": {
    "n": 46,
@@ -89,7 +89,7 @@
    "q": 8.5,
    "r1h": 0.036678,
    "r4h": 0.019377,
-   "r24h": null
+   "r24h": -0.138754
   },
   {
    "sym": "WBTC",
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1796724304122,
+  "updated": 1796727904647,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 616,
+    "n": 617,
     "winRate": 44,
     "avgR": -0.01,
     "avgMfe": 0.33,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "WIN",
+    "type": "PRE_ENTRY",
+    "ts": 1796721188,
+    "q": 8,
+    "entry": 4.9e-05,
+    "sl": 4.4e-05,
+    "riskPct": 9.4,
+    "tp1": 5.4e-05,
+    "tp2": 5.8e-05,
+    "exit": 4.8e-05,
+    "exitReason": "到期平仓 -0.11R",
+    "holdBars": 6,
+    "mfeR": 1.04,
+    "maeR": -0.41,
+    "maxR": 1.04,
+    "finalR": 0.11
+   },
    {
     "sym": "ESP",
     "type": "PRE_ENTRY",
@@ -445,24 +463,6 @@
     "type": "PRE_ENTRY",
     "ts": 1796634101,
     "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "MUBARAK",
-    "type": "RETEST",
-    "ts": 1796633278,
-    "q": 9,
-    "entry": 0.0279,
-    "sl": 0.026028,
-    "riskPct": 6.7,
-    "tp1": 0.029772,
-    "tp2": 0.031645,
-    "exit": 0.02894,
-    "exitReason": "到期平仓 +0.56R",
-    "holdBars": 5,
-    "mfeR": 0.63,
-    "maeR": 0,
-    "maxR": 0.63,
-    "finalR": 0.56
    }
   ]
  }
