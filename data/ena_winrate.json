@@ -1,6 +1,6 @@
 {
- "generated_at": 1796768103,
- "generated_str": "12-09 06:15",
+ "generated_at": 1796771703,
+ "generated_str": "12-09 07:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,9 +22,9 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 823,
+   "n": 824,
    "rate1h": 44,
-   "avg1h": -0.22,
+   "avg1h": -0.23,
    "rate4h": 44,
    "avg4h": -0.41,
    "rate24h": 42,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "WIN",
+   "type": "PRE_ENTRY",
+   "ts": 1796765993,
+   "px": 5.43e-05,
+   "q": 9.5,
+   "r1h": -0.044751,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "WIN",
    "type": "PRE_ENTRY",
@@ -330,20 +340,10 @@
    "r1h": 0.0,
    "r4h": 0.008571,
    "r24h": 0.045714
-  },
-  {
-   "sym": "PUMP",
-   "type": "PRE_ENTRY",
-   "ts": 1796586947,
-   "px": 0.002376,
-   "q": 8.5,
-   "r1h": 0.005471,
-   "r4h": -0.003367,
-   "r24h": -0.018098
   }
  ],
  "replay": {
-  "updated": 1796767504153,
+  "updated": 1796771104260,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -380,6 +380,12 @@
    }
   },
   "last": [
+   {
+    "sym": "WIN",
+    "type": "PRE_ENTRY",
+    "ts": 1796765993,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
    {
     "sym": "WIN",
     "type": "PRE_ENTRY",
@@ -481,12 +487,6 @@
     "maeR": 0,
     "maxR": 0.95,
     "finalR": 0.3
-   },
-   {
-    "sym": "WIN",
-    "type": "PRE_ENTRY",
-    "ts": 1796726575,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
