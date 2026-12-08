@@ -1,6 +1,6 @@
 {
- "generated_at": 1796710504,
- "generated_str": "12-08 14:15",
+ "generated_at": 1796714103,
+ "generated_str": "12-08 15:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -149,7 +149,7 @@
    "q": 8.5,
    "r1h": -0.002885,
    "r4h": -0.013252,
-   "r24h": null
+   "r24h": -0.01698
   },
   {
    "sym": "WBTC",
@@ -159,7 +159,7 @@
    "q": 8.5,
    "r1h": -0.001307,
    "r4h": -0.011496,
-   "r24h": null
+   "r24h": -0.015461
   },
   {
    "sym": "LTC",
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1796709902579,
+  "updated": 1796713501369,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
