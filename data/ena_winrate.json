@@ -1,6 +1,6 @@
 {
- "generated_at": 1796750102,
- "generated_str": "12-09 01:15",
+ "generated_at": 1796753703,
+ "generated_str": "12-09 02:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,11 +22,11 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 820,
+   "n": 821,
    "rate1h": 43,
    "avg1h": -0.23,
    "rate4h": 44,
-   "avg4h": -0.43,
+   "avg4h": -0.42,
    "rate24h": 42,
    "avg24h": -1.12
   },
@@ -42,13 +42,23 @@
  },
  "recent": [
   {
+   "sym": "WIN",
+   "type": "PRE_ENTRY",
+   "ts": 1796748276,
+   "px": 5.184e-05,
+   "q": 9.5,
+   "r1h": 0.004244,
+   "r4h": null,
+   "r24h": null
+  },
+  {
    "sym": "AAVE",
    "type": "PRE_ENTRY",
    "ts": 1796737846,
    "px": 92.52,
    "q": 9,
    "r1h": -0.009079,
-   "r4h": null,
+   "r4h": -0.021941,
    "r24h": null
   },
   {
@@ -58,7 +68,7 @@
    "px": 4.96e-05,
    "q": 9.5,
    "r1h": -0.00504,
-   "r4h": null,
+   "r4h": 0.049597,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": 0.002865,
    "r4h": 0.0,
    "r24h": 0.04298
-  },
-  {
-   "sym": "BCH",
-   "type": "PRE_ENTRY",
-   "ts": 1796581777,
-   "px": 178.0,
-   "q": 9.5,
-   "r1h": 0.011236,
-   "r4h": 0.001685,
-   "r24h": 0.049438
   }
  ],
  "replay": {
-  "updated": 1796749503966,
+  "updated": 1796753104231,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -380,6 +380,12 @@
    }
   },
   "last": [
+   {
+    "sym": "WIN",
+    "type": "PRE_ENTRY",
+    "ts": 1796748276,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
    {
     "sym": "AAVE",
     "type": "PRE_ENTRY",
@@ -480,12 +486,6 @@
     "sym": "ESP",
     "type": "PRE_ENTRY",
     "ts": 1796655971,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "ESP",
-    "type": "PRE_ENTRY",
-    "ts": 1796652059,
     "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
