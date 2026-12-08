@@ -1,6 +1,6 @@
 {
- "generated_at": 1796760903,
- "generated_str": "12-09 04:15",
+ "generated_at": 1796764503,
+ "generated_str": "12-09 05:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,9 +22,9 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 822,
+   "n": 823,
    "rate1h": 44,
-   "avg1h": -0.23,
+   "avg1h": -0.22,
    "rate4h": 44,
    "avg4h": -0.42,
    "rate24h": 42,
@@ -44,6 +44,16 @@
   {
    "sym": "WIN",
    "type": "PRE_ENTRY",
+   "ts": 1796760584,
+   "px": 5.381e-05,
+   "q": 9.5,
+   "r1h": 0.023787,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "WIN",
+   "type": "PRE_ENTRY",
    "ts": 1796752438,
    "px": 5.126e-05,
    "q": 9.5,
@@ -58,7 +68,7 @@
    "px": 5.184e-05,
    "q": 9.5,
    "r1h": 0.004244,
-   "r4h": null,
+   "r4h": 0.038773,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": 0.005471,
    "r4h": -0.003367,
    "r24h": -0.018098
-  },
-  {
-   "sym": "BCH",
-   "type": "RETEST",
-   "ts": 1796583021,
-   "px": 176.8,
-   "q": 9.5,
-   "r1h": 0.0181,
-   "r4h": 0.008484,
-   "r24h": 0.056561
   }
  ],
  "replay": {
-  "updated": 1796760302742,
+  "updated": 1796763903900,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
