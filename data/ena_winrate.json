@@ -1,6 +1,6 @@
 {
- "generated_at": 1796721303,
- "generated_str": "12-08 17:15",
+ "generated_at": 1796724903,
+ "generated_str": "12-08 18:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,13 +22,13 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 814,
+   "n": 815,
    "rate1h": 43,
    "avg1h": -0.23,
    "rate4h": 44,
    "avg4h": -0.43,
    "rate24h": 42,
-   "avg24h": -1.03
+   "avg24h": -1.04
   },
   "EARLY": {
    "n": 46,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "WIN",
+   "type": "PRE_ENTRY",
+   "ts": 1796721188,
+   "px": 4.909e-05,
+   "q": 8,
+   "r1h": -0.02913,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "ESP",
    "type": "PRE_ENTRY",
@@ -89,7 +99,7 @@
    "q": 8.5,
    "r1h": -0.022239,
    "r4h": -0.042856,
-   "r24h": null
+   "r24h": -0.024232
   },
   {
    "sym": "BTC",
@@ -99,7 +109,7 @@
    "q": 8.5,
    "r1h": -0.022466,
    "r4h": -0.04284,
-   "r24h": null
+   "r24h": -0.024176
   },
   {
    "sym": "ESP",
@@ -330,20 +340,10 @@
    "r1h": -0.019718,
    "r4h": -0.014085,
    "r24h": 0.016901
-  },
-  {
-   "sym": "AAVE",
-   "type": "PRE_ENTRY",
-   "ts": 1796573725,
-   "px": 84.54,
-   "q": 9.5,
-   "r1h": -0.013366,
-   "r4h": 0.012184,
-   "r24h": -0.006151
   }
  ],
  "replay": {
-  "updated": 1796720702223,
+  "updated": 1796724304122,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
