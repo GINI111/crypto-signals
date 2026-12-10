@@ -1,6 +1,6 @@
 {
- "generated_at": 1796926503,
- "generated_str": "12-11 02:15",
+ "generated_at": 1796930103,
+ "generated_str": "12-11 03:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1796925904580,
+  "updated": 1796929502577,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -380,6 +380,12 @@
    }
   },
   "last": [
+   {
+    "sym": "APE",
+    "type": "PRE_ENTRY",
+    "ts": 1796922436,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
    {
     "sym": "NMR",
     "type": "PRE_ENTRY",
@@ -445,24 +451,6 @@
     "type": "PRE_ENTRY",
     "ts": 1796760584,
     "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "WIN",
-    "type": "PRE_ENTRY",
-    "ts": 1796752438,
-    "q": 9.5,
-    "entry": 5.1e-05,
-    "sl": 4.7e-05,
-    "riskPct": 8,
-    "tp1": 5.5e-05,
-    "tp2": 5.9e-05,
-    "exit": 5.5e-05,
-    "exitReason": "止损 +0.91R",
-    "holdBars": 2,
-    "mfeR": 1.41,
-    "maeR": 0,
-    "maxR": 1.41,
-    "finalR": 0.93
    }
   ]
  }
