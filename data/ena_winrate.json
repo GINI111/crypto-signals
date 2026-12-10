@@ -1,6 +1,6 @@
 {
- "generated_at": 1796904903,
- "generated_str": "12-10 20:15",
+ "generated_at": 1796908504,
+ "generated_str": "12-10 21:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1796904303891,
+  "updated": 1796907902384,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -380,6 +380,12 @@
    }
   },
   "last": [
+   {
+    "sym": "NMR",
+    "type": "PRE_ENTRY",
+    "ts": 1796900455,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
    {
     "sym": "BTC",
     "type": "PRE_ENTRY",
@@ -457,12 +463,6 @@
     "maeR": 0,
     "maxR": 1.41,
     "finalR": 0.93
-   },
-   {
-    "sym": "WIN",
-    "type": "PRE_ENTRY",
-    "ts": 1796748276,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
