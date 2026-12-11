@@ -1,6 +1,6 @@
 {
- "generated_at": 1796984103,
- "generated_str": "12-11 18:15",
+ "generated_at": 1796987703,
+ "generated_str": "12-11 19:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,13 +22,13 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 831,
+   "n": 832,
    "rate1h": 43,
    "avg1h": -0.26,
    "rate4h": 44,
    "avg4h": -0.45,
    "rate24h": 42,
-   "avg24h": -1.14
+   "avg24h": -1.13
   },
   "EARLY": {
    "n": 46,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "WOO",
+   "type": "PRE_ENTRY",
+   "ts": 1796980861,
+   "px": 0.01432,
+   "q": 8.5,
+   "r1h": 0.025838,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "1000CHEEMS",
    "type": "PRE_ENTRY",
@@ -69,7 +79,7 @@
    "q": 8.5,
    "r1h": -0.058748,
    "r4h": -0.028097,
-   "r24h": null
+   "r24h": 0.047254
   },
   {
    "sym": "BTC",
@@ -330,20 +340,10 @@
    "r1h": -0.001307,
    "r4h": -0.011496,
    "r24h": -0.015461
-  },
-  {
-   "sym": "LTC",
-   "type": "PRE_ENTRY",
-   "ts": 1796620666,
-   "px": 35.87,
-   "q": 9.5,
-   "r1h": -0.019794,
-   "r4h": -0.022024,
-   "r24h": 0.001394
   }
  ],
  "replay": {
-  "updated": 1796983504159,
+  "updated": 1796987103106,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -380,6 +380,12 @@
    }
   },
   "last": [
+   {
+    "sym": "WOO",
+    "type": "PRE_ENTRY",
+    "ts": 1796980861,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
    {
     "sym": "1000CHEEMS",
     "type": "PRE_ENTRY",
@@ -457,12 +463,6 @@
     "maeR": -0.31,
     "maxR": 0.85,
     "finalR": -0.09
-   },
-   {
-    "sym": "WIN",
-    "type": "PRE_ENTRY",
-    "ts": 1796765993,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
