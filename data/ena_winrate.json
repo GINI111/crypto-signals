@@ -1,6 +1,6 @@
 {
- "generated_at": 1796976903,
- "generated_str": "12-11 16:15",
+ "generated_at": 1796980502,
+ "generated_str": "12-11 17:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,7 +22,7 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 830,
+   "n": 831,
    "rate1h": 43,
    "avg1h": -0.26,
    "rate4h": 44,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "1000CHEEMS",
+   "type": "PRE_ENTRY",
+   "ts": 1796974908,
+   "px": 0.000284,
+   "q": 8,
+   "r1h": -0.010563,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "APE",
    "type": "PRE_ENTRY",
@@ -330,20 +340,10 @@
    "r1h": -0.019794,
    "r4h": -0.022024,
    "r24h": 0.001394
-  },
-  {
-   "sym": "LTC",
-   "type": "PRE_ENTRY",
-   "ts": 1796612601,
-   "px": 35.65,
-   "q": 9.5,
-   "r1h": -0.017672,
-   "r4h": -0.01094,
-   "r24h": -0.009537
   }
  ],
  "replay": {
-  "updated": 1796976304000,
+  "updated": 1796979904181,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 624,
+    "n": 625,
     "winRate": 44,
     "avgR": -0.01,
     "avgMfe": 0.33,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "1000CHEEMS",
+    "type": "PRE_ENTRY",
+    "ts": 1796974908,
+    "q": 8,
+    "entry": 0.000284,
+    "sl": 0.000265,
+    "riskPct": 6.8,
+    "tp1": 0.000303,
+    "tp2": 0.000323,
+    "exit": 0.000277,
+    "exitReason": "到期平仓 -0.37R",
+    "holdBars": 6,
+    "mfeR": 0.21,
+    "maeR": -0.37,
+    "maxR": 0.21,
+    "finalR": -0.37
+   },
    {
     "sym": "APE",
     "type": "PRE_ENTRY",
@@ -444,12 +462,6 @@
     "sym": "WIN",
     "type": "PRE_ENTRY",
     "ts": 1796765993,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "WIN",
-    "type": "PRE_ENTRY",
-    "ts": 1796760584,
     "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
