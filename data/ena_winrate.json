@@ -1,6 +1,6 @@
 {
- "generated_at": 1797106503,
- "generated_str": "12-13 04:15",
+ "generated_at": 1797110103,
+ "generated_str": "12-13 05:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797105903610,
+  "updated": 1797109502366,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 633,
+    "n": 634,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.33,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "ALLO",
+    "type": "PRE_ENTRY",
+    "ts": 1797102174,
+    "q": 8.5,
+    "entry": 0.1418,
+    "sl": 0.128114,
+    "riskPct": 9.7,
+    "tp1": 0.155486,
+    "tp2": 0.169171,
+    "exit": 0.1369,
+    "exitReason": "到期平仓 -0.36R",
+    "holdBars": 6,
+    "mfeR": 0,
+    "maeR": -0.38,
+    "maxR": 0,
+    "finalR": -0.36
+   },
    {
     "sym": "ALLO",
     "type": "PRE_ENTRY",
@@ -469,24 +487,6 @@
     "type": "PRE_ENTRY",
     "ts": 1797040997,
     "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "MARSCOIN",
-    "type": "PRE_ENTRY",
-    "ts": 1797035898,
-    "q": 8,
-    "entry": 0.0419,
-    "sl": 0.040296,
-    "riskPct": 3.8,
-    "tp1": 0.043504,
-    "tp2": 0.045107,
-    "exit": 0.040296,
-    "exitReason": "止损 -1.00R",
-    "holdBars": 2,
-    "mfeR": 0,
-    "maeR": -1.18,
-    "maxR": 0,
-    "finalR": -1
    }
   ]
  }
