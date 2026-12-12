@@ -1,6 +1,6 @@
 {
- "generated_at": 1797066903,
- "generated_str": "12-12 17:15",
+ "generated_at": 1797070503,
+ "generated_str": "12-12 18:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,13 +22,13 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 841,
+   "n": 842,
    "rate1h": 43,
-   "avg1h": -0.26,
+   "avg1h": -0.25,
    "rate4h": 43,
-   "avg4h": -0.48,
+   "avg4h": -0.49,
    "rate24h": 42,
-   "avg24h": -1.13
+   "avg24h": -1.15
   },
   "EARLY": {
    "n": 46,
@@ -42,13 +42,23 @@
  },
  "recent": [
   {
+   "sym": "HEI",
+   "type": "PRE_ENTRY",
+   "ts": 1797066546,
+   "px": 0.0463,
+   "q": 8,
+   "r1h": 0.073434,
+   "r4h": null,
+   "r24h": null
+  },
+  {
    "sym": "ENA",
    "type": "PRE_ENTRY",
    "ts": 1797053444,
    "px": 0.1013,
    "q": 8,
    "r1h": -0.009872,
-   "r4h": null,
+   "r4h": -0.020731,
    "r24h": null
   },
   {
@@ -139,7 +149,7 @@
    "q": 8.5,
    "r1h": 0.025838,
    "r4h": -0.173184,
-   "r24h": null
+   "r24h": -0.180168
   },
   {
    "sym": "1000CHEEMS",
@@ -330,20 +340,10 @@
    "r1h": 0.028141,
    "r4h": -0.033886,
    "r24h": -0.212056
-  },
-  {
-   "sym": "ESP",
-   "type": "PRE_ENTRY",
-   "ts": 1796642800,
-   "px": 0.11352,
-   "q": 8.5,
-   "r1h": 0.068094,
-   "r4h": 0.073996,
-   "r24h": -0.143411
   }
  ],
  "replay": {
-  "updated": 1797066302455,
+  "updated": 1797069903809,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
