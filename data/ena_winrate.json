@@ -1,6 +1,6 @@
 {
- "generated_at": 1797045303,
- "generated_str": "12-12 11:15",
+ "generated_at": 1797048903,
+ "generated_str": "12-12 12:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,9 +22,9 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 837,
+   "n": 838,
    "rate1h": 43,
-   "avg1h": -0.26,
+   "avg1h": -0.25,
    "rate4h": 44,
    "avg4h": -0.47,
    "rate24h": 42,
@@ -44,10 +44,20 @@
   {
    "sym": "XPL",
    "type": "PRE_ENTRY",
+   "ts": 1797044880,
+   "px": 0.0257,
+   "q": 9,
+   "r1h": 0.031518,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "XPL",
+   "type": "PRE_ENTRY",
    "ts": 1797040997,
    "px": 0.02572,
    "q": 8.5,
-   "r1h": 0.0,
+   "r1h": 0.02605,
    "r4h": null,
    "r24h": null
   },
@@ -330,20 +340,10 @@
    "r1h": -0.022466,
    "r4h": -0.04284,
    "r24h": -0.024176
-  },
-  {
-   "sym": "ESP",
-   "type": "PRE_ENTRY",
-   "ts": 1796634101,
-   "px": 0.11349,
-   "q": 9,
-   "r1h": 0.036743,
-   "r4h": 0.073839,
-   "r24h": -0.065556
   }
  ],
  "replay": {
-  "updated": 1797044703747,
+  "updated": 1797048304483,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -380,6 +380,12 @@
    }
   },
   "last": [
+   {
+    "sym": "XPL",
+    "type": "PRE_ENTRY",
+    "ts": 1797040997,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
    {
     "sym": "MARSCOIN",
     "type": "PRE_ENTRY",
@@ -480,12 +486,6 @@
     "sym": "APE",
     "type": "PRE_ENTRY",
     "ts": 1796922436,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "NMR",
-    "type": "PRE_ENTRY",
-    "ts": 1796900455,
     "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
