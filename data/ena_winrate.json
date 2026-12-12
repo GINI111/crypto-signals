@@ -1,6 +1,6 @@
 {
- "generated_at": 1797052503,
- "generated_str": "12-12 13:15",
+ "generated_at": 1797056103,
+ "generated_str": "12-12 14:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,10 +22,10 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 838,
+   "n": 840,
    "rate1h": 43,
-   "avg1h": -0.25,
-   "rate4h": 44,
+   "avg1h": -0.26,
+   "rate4h": 43,
    "avg4h": -0.47,
    "rate24h": 42,
    "avg24h": -1.13
@@ -44,6 +44,26 @@
   {
    "sym": "XPL",
    "type": "PRE_ENTRY",
+   "ts": 1797051621,
+   "px": 0.02592,
+   "q": 9,
+   "r1h": -0.029707,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "ENA",
+   "type": "PRE_ENTRY",
+   "ts": 1797049564,
+   "px": 0.103,
+   "q": 8.5,
+   "r1h": -0.018447,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "XPL",
+   "type": "PRE_ENTRY",
    "ts": 1797044880,
    "px": 0.0257,
    "q": 9,
@@ -58,7 +78,7 @@
    "px": 0.02572,
    "q": 8.5,
    "r1h": 0.02605,
-   "r4h": null,
+   "r4h": -0.022162,
    "r24h": null
   },
   {
@@ -320,30 +340,10 @@
    "r1h": 0.036678,
    "r4h": 0.019377,
    "r24h": -0.138754
-  },
-  {
-   "sym": "WBTC",
-   "type": "PRE_ENTRY",
-   "ts": 1796635146,
-   "px": 48763.78,
-   "q": 8.5,
-   "r1h": -0.022239,
-   "r4h": -0.042856,
-   "r24h": -0.024232
-  },
-  {
-   "sym": "BTC",
-   "type": "PRE_ENTRY",
-   "ts": 1796635126,
-   "px": 48705.7,
-   "q": 8.5,
-   "r1h": -0.022466,
-   "r4h": -0.04284,
-   "r24h": -0.024176
   }
  ],
  "replay": {
-  "updated": 1797051904276,
+  "updated": 1797055504741,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,8 +363,8 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 629,
-    "winRate": 44,
+    "n": 630,
+    "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.33,
     "avgMae": -0.3,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "ENA",
+    "type": "PRE_ENTRY",
+    "ts": 1797049564,
+    "q": 8.5,
+    "entry": 0.103,
+    "sl": 0.094654,
+    "riskPct": 8.1,
+    "tp1": 0.111346,
+    "tp2": 0.119693,
+    "exit": 0.1015,
+    "exitReason": "到期平仓 -0.18R",
+    "holdBars": 5,
+    "mfeR": 0.04,
+    "maeR": -0.3,
+    "maxR": 0.04,
+    "finalR": -0.18
+   },
    {
     "sym": "XPL",
     "type": "PRE_ENTRY",
@@ -469,24 +487,6 @@
     "type": "PRE_ENTRY",
     "ts": 1796980861,
     "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "1000CHEEMS",
-    "type": "PRE_ENTRY",
-    "ts": 1796974908,
-    "q": 8,
-    "entry": 0.000284,
-    "sl": 0.000265,
-    "riskPct": 6.8,
-    "tp1": 0.000303,
-    "tp2": 0.000323,
-    "exit": 0.000277,
-    "exitReason": "到期平仓 -0.37R",
-    "holdBars": 6,
-    "mfeR": 0.21,
-    "maeR": -0.37,
-    "maxR": 0.21,
-    "finalR": -0.37
    }
   ]
  }
