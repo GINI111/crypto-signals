@@ -1,6 +1,6 @@
 {
- "generated_at": 1797124503,
- "generated_str": "12-13 09:15",
+ "generated_at": 1797128103,
+ "generated_str": "12-13 10:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -119,7 +119,7 @@
    "q": 8.5,
    "r1h": 0.02605,
    "r4h": -0.022162,
-   "r24h": null
+   "r24h": -0.000389
   },
   {
    "sym": "MARSCOIN",
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797123902815,
+  "updated": 1797127503032,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
