@@ -1,6 +1,6 @@
 {
- "generated_at": 1797419703,
- "generated_str": "12-16 19:15",
+ "generated_at": 1797423304,
+ "generated_str": "12-16 20:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -68,7 +68,7 @@
    "px": 0.816,
    "q": 9,
    "r1h": 0.002451,
-   "r4h": null,
+   "r4h": -0.007353,
    "r24h": null
   },
   {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797419104544,
+  "updated": 1797422703049,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 642,
+    "n": 643,
     "winRate": 43,
     "avgR": -0.02,
     "avgMfe": 0.33,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "TRUMP",
+    "type": "PRE_ENTRY",
+    "ts": 1797416045,
+    "q": 9,
+    "entry": 0.836,
+    "sl": 0.778393,
+    "riskPct": 6.9,
+    "tp1": 0.893607,
+    "tp2": 0.951214,
+    "exit": 0.802,
+    "exitReason": "到期平仓 -0.59R",
+    "holdBars": 6,
+    "mfeR": 0.02,
+    "maeR": -0.64,
+    "maxR": 0.02,
+    "finalR": -0.59
+   },
    {
     "sym": "TRUMP",
     "type": "PRE_ENTRY",
@@ -481,12 +499,6 @@
     "maeR": 0,
     "maxR": 0.34,
     "finalR": 0.29
-   },
-   {
-    "sym": "LUMIA",
-    "type": "PRE_ENTRY",
-    "ts": 1797390143,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
