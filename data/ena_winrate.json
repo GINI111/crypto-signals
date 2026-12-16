@@ -1,6 +1,6 @@
 {
- "generated_at": 1797412503,
- "generated_str": "12-16 17:15",
+ "generated_at": 1797416103,
+ "generated_str": "12-16 18:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,7 +22,7 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 855,
+   "n": 856,
    "rate1h": 43,
    "avg1h": -0.27,
    "rate4h": 43,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "TRUMP",
+   "type": "PRE_ENTRY",
+   "ts": 1797409462,
+   "px": 0.824,
+   "q": 9,
+   "r1h": -0.006068,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "TRUMP",
    "type": "PRE_ENTRY",
@@ -78,7 +88,7 @@
    "px": 0.817,
    "q": 9,
    "r1h": -0.003672,
-   "r4h": null,
+   "r4h": 0.002448,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": -0.111191,
    "r4h": -0.097583,
    "r24h": -0.068218
-  },
-  {
-   "sym": "ENA",
-   "type": "PRE_ENTRY",
-   "ts": 1796778024,
-   "px": 0.1114,
-   "q": 8.5,
-   "r1h": -0.043986,
-   "r4h": -0.052962,
-   "r24h": -0.106822
   }
  ],
  "replay": {
-  "updated": 1797411904144,
+  "updated": 1797415502629,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 641,
+    "n": 642,
     "winRate": 43,
     "avgR": -0.02,
     "avgMfe": 0.33,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "TRUMP",
+    "type": "PRE_ENTRY",
+    "ts": 1797409462,
+    "q": 9,
+    "entry": 0.824,
+    "sl": 0.75575,
+    "riskPct": 8.3,
+    "tp1": 0.89225,
+    "tp2": 0.9605,
+    "exit": 0.817,
+    "exitReason": "到期平仓 -0.10R",
+    "holdBars": 5,
+    "mfeR": 0.04,
+    "maeR": -0.22,
+    "maxR": 0.04,
+    "finalR": -0.1
+   },
    {
     "sym": "TRUMP",
     "type": "PRE_ENTRY",
@@ -469,24 +487,6 @@
     "type": "PRE_ENTRY",
     "ts": 1797390143,
     "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "TRUMP",
-    "type": "PRE_ENTRY",
-    "ts": 1797389317,
-    "q": 8.5,
-    "entry": 0.798,
-    "sl": 0.751821,
-    "riskPct": 5.8,
-    "tp1": 0.844179,
-    "tp2": 0.890357,
-    "exit": 0.799,
-    "exitReason": "到期平仓 +0.02R",
-    "holdBars": 5,
-    "mfeR": 0.17,
-    "maeR": -0.28,
-    "maxR": 0.17,
-    "finalR": 0.02
    }
   ]
  }
