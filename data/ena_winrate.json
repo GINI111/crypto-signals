@@ -1,6 +1,6 @@
 {
- "generated_at": 1797416103,
- "generated_str": "12-16 18:15",
+ "generated_at": 1797419703,
+ "generated_str": "12-16 19:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,9 +22,9 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 856,
+   "n": 857,
    "rate1h": 43,
-   "avg1h": -0.27,
+   "avg1h": -0.28,
    "rate4h": 43,
    "avg4h": -0.52,
    "rate24h": 41,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "TRUMP",
+   "type": "PRE_ENTRY",
+   "ts": 1797416045,
+   "px": 0.836,
+   "q": 9,
+   "r1h": -0.026316,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "TRUMP",
    "type": "PRE_ENTRY",
@@ -68,7 +78,7 @@
    "px": 0.825,
    "q": 9,
    "r1h": -0.018182,
-   "r4h": null,
+   "r4h": -0.012121,
    "r24h": null
   },
   {
@@ -78,7 +88,7 @@
    "px": 0.046,
    "q": 8,
    "r1h": -0.095652,
-   "r4h": null,
+   "r4h": -0.05,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": 0.001295,
    "r4h": -0.018707,
    "r24h": -0.05354
-  },
-  {
-   "sym": "WIN",
-   "type": "PRE_ENTRY",
-   "ts": 1796778444,
-   "px": 5.585e-05,
-   "q": 9.5,
-   "r1h": -0.111191,
-   "r4h": -0.097583,
-   "r24h": -0.068218
   }
  ],
  "replay": {
-  "updated": 1797415502629,
+  "updated": 1797419104544,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
