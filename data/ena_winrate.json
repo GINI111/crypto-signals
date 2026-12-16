@@ -1,6 +1,6 @@
 {
- "generated_at": 1797405303,
- "generated_str": "12-16 15:15",
+ "generated_at": 1797408903,
+ "generated_str": "12-16 16:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,11 +22,11 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 852,
+   "n": 854,
    "rate1h": 43,
-   "avg1h": -0.26,
+   "avg1h": -0.27,
    "rate4h": 43,
-   "avg4h": -0.51,
+   "avg4h": -0.52,
    "rate24h": 41,
    "avg24h": -1.15
   },
@@ -44,6 +44,26 @@
   {
    "sym": "TRUMP",
    "type": "PRE_ENTRY",
+   "ts": 1797402038,
+   "px": 0.825,
+   "q": 9,
+   "r1h": -0.018182,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "LUMIA",
+   "type": "PRE_ENTRY",
+   "ts": 1797401840,
+   "px": 0.046,
+   "q": 8,
+   "r1h": -0.095652,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "TRUMP",
+   "type": "PRE_ENTRY",
    "ts": 1797398344,
    "px": 0.817,
    "q": 9,
@@ -58,7 +78,7 @@
    "px": 0.0454,
    "q": 8,
    "r1h": -0.017621,
-   "r4h": null,
+   "r4h": -0.099119,
    "r24h": null
   },
   {
@@ -68,7 +88,7 @@
    "px": 42.04,
    "q": 8.5,
    "r1h": 0.010704,
-   "r4h": null,
+   "r4h": 0.004757,
    "r24h": null
   },
   {
@@ -320,30 +340,10 @@
    "r1h": -0.018202,
    "r4h": -0.076938,
    "r24h": -0.028523
-  },
-  {
-   "sym": "WIN",
-   "type": "PRE_ENTRY",
-   "ts": 1796765993,
-   "px": 5.43e-05,
-   "q": 9.5,
-   "r1h": -0.044751,
-   "r4h": -0.03849,
-   "r24h": -0.035727
-  },
-  {
-   "sym": "WIN",
-   "type": "PRE_ENTRY",
-   "ts": 1796760584,
-   "px": 5.381e-05,
-   "q": 9.5,
-   "r1h": 0.023787,
-   "r4h": 0.001487,
-   "r24h": -0.034009
   }
  ],
  "replay": {
-  "updated": 1797404705265,
+  "updated": 1797408304179,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 639,
+    "n": 640,
     "winRate": 43,
     "avgR": -0.02,
     "avgMfe": 0.33,
@@ -380,6 +380,30 @@
    }
   },
   "last": [
+   {
+    "sym": "TRUMP",
+    "type": "PRE_ENTRY",
+    "ts": 1797402038,
+    "q": 9,
+    "entry": 0.825,
+    "sl": 0.75025,
+    "riskPct": 9.1,
+    "tp1": 0.89975,
+    "tp2": 0.9745,
+    "exit": 0.814,
+    "exitReason": "到期平仓 -0.15R",
+    "holdBars": 5,
+    "mfeR": 0,
+    "maeR": -0.27,
+    "maxR": 0,
+    "finalR": -0.15
+   },
+   {
+    "sym": "LUMIA",
+    "type": "PRE_ENTRY",
+    "ts": 1797401840,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
    {
     "sym": "TRUMP",
     "type": "PRE_ENTRY",
@@ -451,42 +475,6 @@
     "type": "PRE_ENTRY",
     "ts": 1797386431,
     "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "ALGO",
-    "type": "PRE_ENTRY",
-    "ts": 1797364970,
-    "q": 8.5,
-    "entry": 0.1011,
-    "sl": 0.096004,
-    "riskPct": 5,
-    "tp1": 0.106196,
-    "tp2": 0.111293,
-    "exit": 0.1001,
-    "exitReason": "到期平仓 -0.20R",
-    "holdBars": 6,
-    "mfeR": 0.18,
-    "maeR": -0.41,
-    "maxR": 0.18,
-    "finalR": -0.2
-   },
-   {
-    "sym": "ETC",
-    "type": "PRE_ENTRY",
-    "ts": 1797150206,
-    "q": 8.5,
-    "entry": 4.98,
-    "sl": 4.596429,
-    "riskPct": 7.7,
-    "tp1": 5.363571,
-    "tp2": 5.747143,
-    "exit": 4.85,
-    "exitReason": "到期平仓 -0.34R",
-    "holdBars": 5,
-    "mfeR": 0,
-    "maeR": -0.47,
-    "maxR": 0,
-    "finalR": -0.34
    }
   ]
  }
