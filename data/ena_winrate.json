@@ -1,6 +1,6 @@
 {
- "generated_at": 1797484504,
- "generated_str": "12-17 13:15",
+ "generated_at": 1797488103,
+ "generated_str": "12-17 14:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -119,7 +119,7 @@
    "q": 9,
    "r1h": -0.003672,
    "r4h": 0.002448,
-   "r24h": null
+   "r24h": 0.00612
   },
   {
    "sym": "LUMIA",
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797483904726,
+  "updated": 1797487503822,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 644,
+    "n": 645,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.33,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "PEPE",
+    "type": "PRE_ENTRY",
+    "ts": 1797480039,
+    "q": 9,
+    "entry": 4e-06,
+    "sl": 4e-06,
+    "riskPct": 6.2,
+    "tp1": 4e-06,
+    "tp2": 4e-06,
+    "exit": 4e-06,
+    "exitReason": "止损 -InfinityR",
+    "holdBars": 1,
+    "mfeR": 0,
+    "maeR": null,
+    "maxR": 0,
+    "finalR": null
+   },
    {
     "sym": "ENA",
     "type": "PRE_ENTRY",
@@ -493,12 +511,6 @@
     "maeR": -0.01,
     "maxR": 0.27,
     "finalR": 0.03
-   },
-   {
-    "sym": "LUMIA",
-    "type": "PRE_ENTRY",
-    "ts": 1797394456,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
