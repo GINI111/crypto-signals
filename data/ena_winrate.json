@@ -1,6 +1,6 @@
 {
- "generated_at": 1797480904,
- "generated_str": "12-17 12:15",
+ "generated_at": 1797484504,
+ "generated_str": "12-17 13:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,9 +22,9 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 857,
+   "n": 859,
    "rate1h": 43,
-   "avg1h": -0.28,
+   "avg1h": -0.27,
    "rate4h": 43,
    "avg4h": -0.53,
    "rate24h": 41,
@@ -41,6 +41,26 @@
   }
  },
  "recent": [
+  {
+   "sym": "PEPE",
+   "type": "PRE_ENTRY",
+   "ts": 1797480039,
+   "px": 3.78e-06,
+   "q": 9,
+   "r1h": -0.002646,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "ENA",
+   "type": "PRE_ENTRY",
+   "ts": 1797478395,
+   "px": 0.1042,
+   "q": 9.5,
+   "r1h": 0.023033,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "TRUMP",
    "type": "PRE_ENTRY",
@@ -320,30 +340,10 @@
    "r1h": -0.039252,
    "r4h": -0.039252,
    "r24h": -0.013084
-  },
-  {
-   "sym": "NMR",
-   "type": "PRE_ENTRY",
-   "ts": 1796900455,
-   "px": 7.83,
-   "q": 8.5,
-   "r1h": -0.058748,
-   "r4h": -0.028097,
-   "r24h": 0.047254
-  },
-  {
-   "sym": "BTC",
-   "type": "PRE_ENTRY",
-   "ts": 1796828428,
-   "px": 50576.48,
-   "q": 8.5,
-   "r1h": 0.001295,
-   "r4h": -0.018707,
-   "r24h": -0.05354
   }
  ],
  "replay": {
-  "updated": 1797480304296,
+  "updated": 1797483904726,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,9 +363,9 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 643,
+    "n": 644,
     "winRate": 43,
-    "avgR": -0.02,
+    "avgR": -0.01,
     "avgMfe": 0.33,
     "avgMae": -0.3,
     "avgHoldMin": 110
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "ENA",
+    "type": "PRE_ENTRY",
+    "ts": 1797478395,
+    "q": 9.5,
+    "entry": 0.1042,
+    "sl": 0.099071,
+    "riskPct": 4.9,
+    "tp1": 0.109329,
+    "tp2": 0.114457,
+    "exit": 0.1085,
+    "exitReason": "到期平仓 +0.84R",
+    "holdBars": 6,
+    "mfeR": 0.9,
+    "maeR": 0,
+    "maxR": 0.9,
+    "finalR": 0.84
+   },
    {
     "sym": "TRUMP",
     "type": "PRE_ENTRY",
@@ -481,24 +499,6 @@
     "type": "PRE_ENTRY",
     "ts": 1797394456,
     "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "LTC",
-    "type": "PRE_ENTRY",
-    "ts": 1797393625,
-    "q": 8.5,
-    "entry": 42.04,
-    "sl": 39.421786,
-    "riskPct": 6.2,
-    "tp1": 44.658214,
-    "tp2": 47.276429,
-    "exit": 42.8,
-    "exitReason": "到期平仓 +0.29R",
-    "holdBars": 6,
-    "mfeR": 0.34,
-    "maeR": 0,
-    "maxR": 0.34,
-    "finalR": 0.29
    }
   ]
  }
