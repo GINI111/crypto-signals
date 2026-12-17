@@ -1,6 +1,6 @@
 {
- "generated_at": 1797502503,
- "generated_str": "12-17 18:15",
+ "generated_at": 1797506103,
+ "generated_str": "12-17 19:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,7 +22,7 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 862,
+   "n": 863,
    "rate1h": 43,
    "avg1h": -0.27,
    "rate4h": 43,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "ENA",
+   "type": "PRE_ENTRY",
+   "ts": 1797500572,
+   "px": 0.1098,
+   "q": 9,
+   "r1h": 0.014572,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "FIL",
    "type": "PRE_ENTRY",
@@ -330,20 +340,10 @@
    "r1h": -0.011564,
    "r4h": -0.021619,
    "r24h": -0.002262
-  },
-  {
-   "sym": "LTC",
-   "type": "PRE_ENTRY",
-   "ts": 1797008425,
-   "px": 39.03,
-   "q": 9,
-   "r1h": 0.020497,
-   "r4h": -0.00538,
-   "r24h": 0.012554
   }
  ],
  "replay": {
-  "updated": 1797501905113,
+  "updated": 1797505505135,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 648,
+    "n": 649,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.33,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "ENA",
+    "type": "PRE_ENTRY",
+    "ts": 1797500572,
+    "q": 9,
+    "entry": 0.1098,
+    "sl": 0.103411,
+    "riskPct": 5.8,
+    "tp1": 0.116189,
+    "tp2": 0.122579,
+    "exit": 0.1117,
+    "exitReason": "到期平仓 +0.30R",
+    "holdBars": 6,
+    "mfeR": 0.33,
+    "maeR": -0.03,
+    "maxR": 0.33,
+    "finalR": 0.3
+   },
    {
     "sym": "FIL",
     "type": "PRE_ENTRY",
@@ -505,24 +523,6 @@
     "maeR": -0.22,
     "maxR": 0.04,
     "finalR": -0.1
-   },
-   {
-    "sym": "TRUMP",
-    "type": "PRE_ENTRY",
-    "ts": 1797405750,
-    "q": 9,
-    "entry": 0.816,
-    "sl": 0.749393,
-    "riskPct": 8.2,
-    "tp1": 0.882607,
-    "tp2": 0.949214,
-    "exit": 0.822,
-    "exitReason": "到期平仓 +0.09R",
-    "holdBars": 5,
-    "mfeR": 0.2,
-    "maeR": -0.17,
-    "maxR": 0.2,
-    "finalR": 0.09
    }
   ]
  }
