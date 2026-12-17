@@ -1,6 +1,6 @@
 {
- "generated_at": 1797495303,
- "generated_str": "12-17 16:15",
+ "generated_at": 1797498903,
+ "generated_str": "12-17 17:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -58,7 +58,7 @@
    "px": 3.78e-06,
    "q": 9,
    "r1h": -0.002646,
-   "r4h": 0.0,
+   "r4h": -0.002646,
    "r24h": null
   },
   {
@@ -89,7 +89,7 @@
    "q": 9,
    "r1h": -0.006068,
    "r4h": -0.008495,
-   "r24h": null
+   "r24h": 0.010922
   },
   {
    "sym": "TRUMP",
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797494702700,
+  "updated": 1797498303834,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
