@@ -1,6 +1,6 @@
 {
- "generated_at": 1797617704,
- "generated_str": "12-19 02:15",
+ "generated_at": 1797621303,
+ "generated_str": "12-19 03:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -249,7 +249,7 @@
    "q": 8,
    "r1h": 0.002027,
    "r4h": -0.013288,
-   "r24h": null
+   "r24h": 0.001577
   },
   {
    "sym": "ENA",
@@ -259,7 +259,7 @@
    "q": 10,
    "r1h": 0.007679,
    "r4h": 0.008532,
-   "r24h": null
+   "r24h": -0.005119
   },
   {
    "sym": "XPL",
@@ -269,7 +269,7 @@
    "q": 9.5,
    "r1h": -0.011543,
    "r4h": -0.030012,
-   "r24h": null
+   "r24h": -0.021547
   },
   {
    "sym": "ICP",
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797617102206,
+  "updated": 1797620702975,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
