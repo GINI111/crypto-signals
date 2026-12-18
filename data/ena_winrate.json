@@ -1,6 +1,6 @@
 {
- "generated_at": 1797632103,
- "generated_str": "12-19 06:15",
+ "generated_at": 1797635703,
+ "generated_str": "12-19 07:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,13 +22,13 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 911,
+   "n": 912,
    "rate1h": 43,
    "avg1h": -0.23,
    "rate4h": 43,
    "avg4h": -0.37,
    "rate24h": 42,
-   "avg24h": -1.12
+   "avg24h": -1.11
   },
   "EARLY": {
    "n": 46,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "PUMP",
+   "type": "PRE_ENTRY",
+   "ts": 1797630962,
+   "px": 0.002768,
+   "q": 8.5,
+   "r1h": -0.004335,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "EDEN",
    "type": "PRE_ENTRY",
@@ -119,7 +129,7 @@
    "q": 9,
    "r1h": 0.000422,
    "r4h": -0.023236,
-   "r24h": null
+   "r24h": 0.063371
   },
   {
    "sym": "AERO",
@@ -129,7 +139,7 @@
    "q": 8.5,
    "r1h": -0.008413,
    "r4h": -0.012058,
-   "r24h": null
+   "r24h": 0.042344
   },
   {
    "sym": "MON",
@@ -330,20 +340,10 @@
    "r1h": 0.018555,
    "r4h": 0.015625,
    "r24h": 0.03125
-  },
-  {
-   "sym": "ENA",
-   "type": "PRE_ENTRY",
-   "ts": 1797527197,
-   "px": 0.1183,
-   "q": 10,
-   "r1h": -0.008453,
-   "r4h": 0.008453,
-   "r24h": -0.029586
   }
  ],
  "replay": {
-  "updated": 1797631502076,
+  "updated": 1797635104135,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 693,
+    "n": 694,
     "winRate": 44,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "PUMP",
+    "type": "PRE_ENTRY",
+    "ts": 1797630962,
+    "q": 8.5,
+    "entry": 0.002768,
+    "sl": 0.002582,
+    "riskPct": 6.7,
+    "tp1": 0.002954,
+    "tp2": 0.00314,
+    "exit": 0.00275,
+    "exitReason": "到期平仓 -0.10R",
+    "holdBars": 5,
+    "mfeR": 0.04,
+    "maeR": -0.12,
+    "maxR": 0.04,
+    "finalR": -0.1
+   },
    {
     "sym": "EDEN",
     "type": "PRE_ENTRY",
@@ -493,24 +511,6 @@
     "maeR": -0.12,
     "maxR": 0.4,
     "finalR": -0.01
-   },
-   {
-    "sym": "EGLD",
-    "type": "PRE_ENTRY",
-    "ts": 1797547802,
-    "q": 9,
-    "entry": 2.367,
-    "sl": 2.192393,
-    "riskPct": 7.4,
-    "tp1": 2.541607,
-    "tp2": 2.716214,
-    "exit": 2.317,
-    "exitReason": "到期平仓 -0.29R",
-    "holdBars": 5,
-    "mfeR": 0.16,
-    "maeR": -0.48,
-    "maxR": 0.16,
-    "finalR": -0.29
    }
   ]
  }
