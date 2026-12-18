@@ -1,6 +1,6 @@
 {
- "generated_at": 1797599703,
- "generated_str": "12-18 21:15",
+ "generated_at": 1797603303,
+ "generated_str": "12-18 22:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -26,9 +26,9 @@
    "rate1h": 43,
    "avg1h": -0.23,
    "rate4h": 43,
-   "avg4h": -0.43,
+   "avg4h": -0.41,
    "rate24h": 41,
-   "avg24h": -1.21
+   "avg24h": -1.2
   },
   "EARLY": {
    "n": 46,
@@ -58,7 +58,7 @@
    "px": 0.0636,
    "q": 8.5,
    "r1h": 0.106132,
-   "r4h": null,
+   "r4h": 0.199686,
    "r24h": null
   },
   {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797599104429,
+  "updated": 1797602702310,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -380,6 +380,12 @@
    }
   },
   "last": [
+   {
+    "sym": "EDEN",
+    "type": "PRE_ENTRY",
+    "ts": 1797595751,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
    {
     "sym": "EDEN",
     "type": "PRE_ENTRY",
@@ -505,24 +511,6 @@
     "maeR": -0.48,
     "maxR": 0.16,
     "finalR": -0.29
-   },
-   {
-    "sym": "AERO",
-    "type": "PRE_ENTRY",
-    "ts": 1797546978,
-    "q": 8.5,
-    "entry": 0.3566,
-    "sl": 0.333571,
-    "riskPct": 6.5,
-    "tp1": 0.379629,
-    "tp2": 0.402657,
-    "exit": 0.3567,
-    "exitReason": "到期平仓 +0.00R",
-    "holdBars": 6,
-    "mfeR": 0.02,
-    "maeR": -0.33,
-    "maxR": 0.02,
-    "finalR": 0
    }
   ]
  }
