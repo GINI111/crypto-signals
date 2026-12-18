@@ -1,6 +1,6 @@
 {
- "generated_at": 1797588903,
- "generated_str": "12-18 18:15",
+ "generated_at": 1797592503,
+ "generated_str": "12-18 19:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,13 +22,13 @@
    "avg24h": 1.47
   },
   "PRE_ENTRY": {
-   "n": 909,
+   "n": 910,
    "rate1h": 43,
-   "avg1h": -0.25,
+   "avg1h": -0.24,
    "rate4h": 43,
    "avg4h": -0.43,
    "rate24h": 41,
-   "avg24h": -1.24
+   "avg24h": -1.21
   },
   "EARLY": {
    "n": 46,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "EDEN",
+   "type": "PRE_ENTRY",
+   "ts": 1797585475,
+   "px": 0.0636,
+   "q": 8.5,
+   "r1h": 0.106132,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "FLOKI",
    "type": "PRE_ENTRY",
@@ -330,20 +340,10 @@
    "r1h": 0.061681,
    "r4h": 0.054742,
    "r24h": null
-  },
-  {
-   "sym": "ETH",
-   "type": "PRE_ENTRY",
-   "ts": 1797526363,
-   "px": 1476.36,
-   "q": 9.5,
-   "r1h": 0.011007,
-   "r4h": 0.009537,
-   "r24h": null
   }
  ],
  "replay": {
-  "updated": 1797588303892,
+  "updated": 1797591902477,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 692,
+    "n": 693,
     "winRate": 44,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "EDEN",
+    "type": "PRE_ENTRY",
+    "ts": 1797585475,
+    "q": 8.5,
+    "entry": 0.0636,
+    "sl": 0.05919,
+    "riskPct": 6.9,
+    "tp1": 0.06801,
+    "tp2": 0.072421,
+    "exit": 0.06256,
+    "exitReason": "到期平仓 -0.24R",
+    "holdBars": 5,
+    "mfeR": 0,
+    "maeR": -0.45,
+    "maxR": 0,
+    "finalR": -0.24
+   },
    {
     "sym": "FLOKI",
     "type": "PRE_ENTRY",
@@ -505,12 +523,6 @@
     "maeR": -0.33,
     "maxR": 0.02,
     "finalR": 0
-   },
-   {
-    "sym": "MON",
-    "type": "PRE_ENTRY",
-    "ts": 1797544477,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
