@@ -1,6 +1,6 @@
 {
- "generated_at": 1797675303,
- "generated_str": "12-19 18:15",
+ "generated_at": 1797678904,
+ "generated_str": "12-19 19:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -26,7 +26,7 @@
    "rate1h": 43,
    "avg1h": -0.24,
    "rate4h": 43,
-   "avg4h": -0.37,
+   "avg4h": -0.38,
    "rate24h": 42,
    "avg24h": -1.01
   },
@@ -78,7 +78,7 @@
    "px": 0.04667,
    "q": 8.5,
    "r1h": -0.012213,
-   "r4h": null,
+   "r4h": -0.015427,
    "r24h": null
   },
   {
@@ -88,7 +88,7 @@
    "px": 0.324,
    "q": 9.5,
    "r1h": -0.020988,
-   "r4h": null,
+   "r4h": -0.030556,
    "r24h": null
   },
   {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797674704655,
+  "updated": 1797678302386,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 708,
+    "n": 709,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "WLD",
+    "type": "PRE_ENTRY",
+    "ts": 1797670981,
+    "q": 8.5,
+    "entry": 0.2638,
+    "sl": 0.241057,
+    "riskPct": 8.6,
+    "tp1": 0.286543,
+    "tp2": 0.309286,
+    "exit": 0.2596,
+    "exitReason": "到期平仓 -0.18R",
+    "holdBars": 6,
+    "mfeR": 0,
+    "maeR": -0.28,
+    "maxR": 0,
+    "finalR": -0.18
+   },
    {
     "sym": "SUI",
     "type": "PRE_ENTRY",
@@ -505,24 +523,6 @@
     "maeR": -0.16,
     "maxR": 0.07,
     "finalR": -0.09
-   },
-   {
-    "sym": "MARSCOIN",
-    "type": "PRE_ENTRY",
-    "ts": 1797654024,
-    "q": 8.5,
-    "entry": 0.0436,
-    "sl": 0.039475,
-    "riskPct": 9.5,
-    "tp1": 0.047725,
-    "tp2": 0.05185,
-    "exit": 0.0429,
-    "exitReason": "到期平仓 -0.17R",
-    "holdBars": 5,
-    "mfeR": 0.1,
-    "maeR": -0.44,
-    "maxR": 0.1,
-    "finalR": -0.17
    }
   ]
  }
