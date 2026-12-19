@@ -1,6 +1,6 @@
 {
- "generated_at": 1797682503,
- "generated_str": "12-19 20:15",
+ "generated_at": 1797686103,
+ "generated_str": "12-19 21:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,11 +22,11 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 927,
+   "n": 928,
    "rate1h": 43,
    "avg1h": -0.24,
    "rate4h": 43,
-   "avg4h": -0.37,
+   "avg4h": -0.38,
    "rate24h": 42,
    "avg24h": -0.99
   },
@@ -42,13 +42,23 @@
  },
  "recent": [
   {
+   "sym": "TAO",
+   "type": "PRE_ENTRY",
+   "ts": 1797679332,
+   "px": 180.0,
+   "q": 9.5,
+   "r1h": 0.002222,
+   "r4h": null,
+   "r24h": null
+  },
+  {
    "sym": "WLD",
    "type": "PRE_ENTRY",
    "ts": 1797670981,
    "px": 0.2638,
    "q": 8.5,
    "r1h": -0.018575,
-   "r4h": null,
+   "r4h": -0.020091,
    "r24h": null
   },
   {
@@ -58,7 +68,7 @@
    "px": 0.6224,
    "q": 9.5,
    "r1h": -0.005463,
-   "r4h": null,
+   "r4h": -0.010283,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": -0.011785,
    "r4h": -0.012222,
    "r24h": 0.025753
-  },
-  {
-   "sym": "AERO",
-   "type": "PRE_ENTRY",
-   "ts": 1797541364,
-   "px": 0.3608,
-   "q": 9,
-   "r1h": 0.000831,
-   "r4h": -0.016075,
-   "r24h": 0.010809
   }
  ],
  "replay": {
-  "updated": 1797681904884,
+  "updated": 1797685502143,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 709,
+    "n": 710,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "TAO",
+    "type": "PRE_ENTRY",
+    "ts": 1797679332,
+    "q": 9.5,
+    "entry": 180,
+    "sl": 169.217857,
+    "riskPct": 6,
+    "tp1": 190.782143,
+    "tp2": 201.564286,
+    "exit": 180.2,
+    "exitReason": "到期平仓 +0.02R",
+    "holdBars": 5,
+    "mfeR": 0.13,
+    "maeR": -0.14,
+    "maxR": 0.13,
+    "finalR": 0.02
+   },
    {
     "sym": "WLD",
     "type": "PRE_ENTRY",
@@ -505,24 +523,6 @@
     "maeR": -0.31,
     "maxR": 0.03,
     "finalR": -0.22
-   },
-   {
-    "sym": "PUMP",
-    "type": "PRE_ENTRY",
-    "ts": 1797656465,
-    "q": 9.5,
-    "entry": 0.002864,
-    "sl": 0.002704,
-    "riskPct": 5.6,
-    "tp1": 0.003024,
-    "tp2": 0.003184,
-    "exit": 0.002849,
-    "exitReason": "到期平仓 -0.09R",
-    "holdBars": 6,
-    "mfeR": 0.07,
-    "maeR": -0.16,
-    "maxR": 0.07,
-    "finalR": -0.09
    }
   ]
  }
