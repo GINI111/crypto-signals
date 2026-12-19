@@ -1,6 +1,6 @@
 {
- "generated_at": 1797657303,
- "generated_str": "12-19 13:15",
+ "generated_at": 1797660903,
+ "generated_str": "12-19 14:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,10 +22,10 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 918,
+   "n": 920,
    "rate1h": 43,
    "avg1h": -0.23,
-   "rate4h": 43,
+   "rate4h": 44,
    "avg4h": -0.37,
    "rate24h": 42,
    "avg24h": -1.08
@@ -41,6 +41,26 @@
   }
  },
  "recent": [
+  {
+   "sym": "PUMP",
+   "type": "PRE_ENTRY",
+   "ts": 1797656465,
+   "px": 0.002864,
+   "q": 9.5,
+   "r1h": -0.00838,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "MARSCOIN",
+   "type": "PRE_ENTRY",
+   "ts": 1797654024,
+   "px": 0.0436,
+   "q": 8.5,
+   "r1h": -0.034404,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "PUMP",
    "type": "PRE_ENTRY",
@@ -68,7 +88,7 @@
    "px": 0.002817,
    "q": 9.5,
    "r1h": 0.011005,
-   "r4h": null,
+   "r4h": 0.00923,
    "r24h": null
   },
   {
@@ -78,7 +98,7 @@
    "px": 4.426,
    "q": 8.5,
    "r1h": -0.0061,
-   "r4h": null,
+   "r4h": 0.002033,
    "r24h": null
   },
   {
@@ -88,7 +108,7 @@
    "px": 0.04939,
    "q": 8.5,
    "r1h": -0.001215,
-   "r4h": null,
+   "r4h": 0.005264,
    "r24h": null
   },
   {
@@ -320,30 +340,10 @@
    "r1h": 0.002027,
    "r4h": -0.013288,
    "r24h": 0.001577
-  },
-  {
-   "sym": "ENA",
-   "type": "PRE_ENTRY",
-   "ts": 1797534292,
-   "px": 0.1172,
-   "q": 10,
-   "r1h": 0.007679,
-   "r4h": 0.008532,
-   "r24h": -0.005119
-  },
-  {
-   "sym": "XPL",
-   "type": "PRE_ENTRY",
-   "ts": 1797532013,
-   "px": 0.02599,
-   "q": 9.5,
-   "r1h": -0.011543,
-   "r4h": -0.030012,
-   "r24h": -0.021547
   }
  ],
  "replay": {
-  "updated": 1797656705079,
+  "updated": 1797660304871,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 700,
+    "n": 701,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "MARSCOIN",
+    "type": "PRE_ENTRY",
+    "ts": 1797654024,
+    "q": 8.5,
+    "entry": 0.0436,
+    "sl": 0.039475,
+    "riskPct": 9.5,
+    "tp1": 0.047725,
+    "tp2": 0.05185,
+    "exit": 0.0429,
+    "exitReason": "到期平仓 -0.17R",
+    "holdBars": 5,
+    "mfeR": 0.1,
+    "maeR": -0.44,
+    "maxR": 0.1,
+    "finalR": -0.17
+   },
    {
     "sym": "PUMP",
     "type": "PRE_ENTRY",
@@ -505,12 +523,6 @@
     "maeR": -0.12,
     "maxR": 0.04,
     "finalR": -0.1
-   },
-   {
-    "sym": "EDEN",
-    "type": "PRE_ENTRY",
-    "ts": 1797595751,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
