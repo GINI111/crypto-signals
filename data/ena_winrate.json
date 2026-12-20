@@ -1,6 +1,6 @@
 {
- "generated_at": 1797754503,
- "generated_str": "12-20 16:15",
+ "generated_at": 1797758103,
+ "generated_str": "12-20 17:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,13 +22,13 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 935,
+   "n": 936,
    "rate1h": 43,
    "avg1h": -0.24,
    "rate4h": 43,
    "avg4h": -0.39,
    "rate24h": 42,
-   "avg24h": -0.97
+   "avg24h": -0.98
   },
   "EARLY": {
    "n": 46,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "EIGEN",
+   "type": "PRE_ENTRY",
+   "ts": 1797751007,
+   "px": 0.0871,
+   "q": 8,
+   "r1h": -0.001148,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "BARD",
    "type": "PRE_ENTRY",
@@ -129,7 +139,7 @@
    "q": 8.5,
    "r1h": -0.018575,
    "r4h": -0.020091,
-   "r24h": null
+   "r24h": -0.03677
   },
   {
    "sym": "SUI",
@@ -139,7 +149,7 @@
    "q": 9.5,
    "r1h": -0.005463,
    "r4h": -0.010283,
-   "r24h": null
+   "r24h": -0.044505
   },
   {
    "sym": "TAO",
@@ -330,20 +340,10 @@
    "r1h": -0.017529,
    "r4h": 0.19923,
    "r24h": 0.083369
-  },
-  {
-   "sym": "EGLD",
-   "type": "PRE_ENTRY",
-   "ts": 1797556988,
-   "px": 2.334,
-   "q": 8.5,
-   "r1h": -0.009426,
-   "r4h": -0.035133,
-   "r24h": 0.083119
   }
  ],
  "replay": {
-  "updated": 1797753903917,
+  "updated": 1797757504066,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 716,
+    "n": 717,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "EIGEN",
+    "type": "PRE_ENTRY",
+    "ts": 1797751007,
+    "q": 8,
+    "entry": 0.0871,
+    "sl": 0.080454,
+    "riskPct": 7.6,
+    "tp1": 0.093746,
+    "tp2": 0.100393,
+    "exit": 0.0875,
+    "exitReason": "到期平仓 +0.06R",
+    "holdBars": 5,
+    "mfeR": 0.33,
+    "maeR": -0.15,
+    "maxR": 0.33,
+    "finalR": 0.06
+   },
    {
     "sym": "BARD",
     "type": "PRE_ENTRY",
@@ -493,24 +511,6 @@
     "maeR": -0.58,
     "maxR": 0,
     "finalR": -0.54
-   },
-   {
-    "sym": "TAO",
-    "type": "PRE_ENTRY",
-    "ts": 1797679332,
-    "q": 9.5,
-    "entry": 180,
-    "sl": 169.217857,
-    "riskPct": 6,
-    "tp1": 190.782143,
-    "tp2": 201.564286,
-    "exit": 180.2,
-    "exitReason": "到期平仓 +0.02R",
-    "holdBars": 5,
-    "mfeR": 0.13,
-    "maeR": -0.14,
-    "maxR": 0.13,
-    "finalR": 0.02
    }
   ]
  }
