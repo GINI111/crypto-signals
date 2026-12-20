@@ -1,6 +1,6 @@
 {
- "generated_at": 1797743703,
- "generated_str": "12-20 13:15",
+ "generated_at": 1797747303,
+ "generated_str": "12-20 14:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -28,7 +28,7 @@
    "rate4h": 43,
    "avg4h": -0.38,
    "rate24h": 42,
-   "avg24h": -0.97
+   "avg24h": -0.98
   },
   "EARLY": {
    "n": 46,
@@ -179,7 +179,7 @@
    "q": 10,
    "r1h": -0.030018,
    "r4h": -0.043663,
-   "r24h": null
+   "r24h": -0.033354
   },
   {
    "sym": "MARSCOIN",
@@ -189,7 +189,7 @@
    "q": 8.5,
    "r1h": -0.016279,
    "r4h": -0.011628,
-   "r24h": null
+   "r24h": -0.02093
   },
   {
    "sym": "PUMP",
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797743102798,
+  "updated": 1797746702241,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
