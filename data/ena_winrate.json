@@ -1,6 +1,6 @@
 {
- "generated_at": 1797740104,
- "generated_str": "12-20 12:15",
+ "generated_at": 1797743703,
+ "generated_str": "12-20 13:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -199,7 +199,7 @@
    "q": 9.5,
    "r1h": -0.00838,
    "r4h": -0.005936,
-   "r24h": null
+   "r24h": 0.006634
   },
   {
    "sym": "MARSCOIN",
@@ -209,7 +209,7 @@
    "q": 8.5,
    "r1h": -0.034404,
    "r4h": -0.034404,
-   "r24h": null
+   "r24h": -0.038991
   },
   {
    "sym": "PUMP",
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797739504140,
+  "updated": 1797743102798,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -380,6 +380,12 @@
    }
   },
   "last": [
+   {
+    "sym": "BARD",
+    "type": "PRE_ENTRY",
+    "ts": 1797735966,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
    {
     "sym": "ENA",
     "type": "PRE_ENTRY",
@@ -505,24 +511,6 @@
     "maeR": -0.14,
     "maxR": 0.13,
     "finalR": 0.02
-   },
-   {
-    "sym": "WLD",
-    "type": "PRE_ENTRY",
-    "ts": 1797670981,
-    "q": 8.5,
-    "entry": 0.2638,
-    "sl": 0.241057,
-    "riskPct": 8.6,
-    "tp1": 0.286543,
-    "tp2": 0.309286,
-    "exit": 0.2596,
-    "exitReason": "到期平仓 -0.18R",
-    "holdBars": 6,
-    "mfeR": 0,
-    "maeR": -0.28,
-    "maxR": 0,
-    "finalR": -0.18
    }
   ]
  }
