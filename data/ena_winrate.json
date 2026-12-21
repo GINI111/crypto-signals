@@ -1,6 +1,6 @@
 {
- "generated_at": 1797858903,
- "generated_str": "12-21 21:15",
+ "generated_at": 1797862503,
+ "generated_str": "12-21 22:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -28,7 +28,7 @@
    "rate4h": 43,
    "avg4h": -0.41,
    "rate24h": 42,
-   "avg24h": -1.07
+   "avg24h": -1.08
   },
   "EARLY": {
    "n": 46,
@@ -109,7 +109,7 @@
    "q": 9,
    "r1h": -0.068309,
    "r4h": -0.078387,
-   "r24h": null
+   "r24h": -0.167973
   },
   {
    "sym": "EIGEN",
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797858302855,
+  "updated": 1797861902229,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
