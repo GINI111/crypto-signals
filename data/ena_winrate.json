@@ -1,6 +1,6 @@
 {
- "generated_at": 1797934503,
- "generated_str": "12-22 18:15",
+ "generated_at": 1797938103,
+ "generated_str": "12-22 19:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797933904486,
+  "updated": 1797937504127,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -380,6 +380,12 @@
    }
   },
   "last": [
+   {
+    "sym": "GTC",
+    "type": "PRE_ENTRY",
+    "ts": 1797930196,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
    {
     "sym": "GTC",
     "type": "PRE_ENTRY",
@@ -493,12 +499,6 @@
     "maeR": -0.16,
     "maxR": 0.29,
     "finalR": 0.11
-   },
-   {
-    "sym": "STRK",
-    "type": "PRE_ENTRY",
-    "ts": 1797800975,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
