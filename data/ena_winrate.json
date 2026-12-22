@@ -1,6 +1,6 @@
 {
- "generated_at": 1797912903,
- "generated_str": "12-22 12:15",
+ "generated_at": 1797916504,
+ "generated_str": "12-22 13:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797912304469,
+  "updated": 1797915903792,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 726,
+    "n": 727,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "币安人生",
+    "type": "PRE_ENTRY",
+    "ts": 1797908874,
+    "q": 9.5,
+    "entry": 0.5471,
+    "sl": 0.501768,
+    "riskPct": 8.3,
+    "tp1": 0.592432,
+    "tp2": 0.637764,
+    "exit": 0.5309,
+    "exitReason": "到期平仓 -0.36R",
+    "holdBars": 6,
+    "mfeR": 0.1,
+    "maeR": -0.44,
+    "maxR": 0.1,
+    "finalR": -0.36
+   },
    {
     "sym": "币安人生",
     "type": "PRE_ENTRY",
@@ -481,24 +499,6 @@
     "maeR": -0.12,
     "maxR": 0.34,
     "finalR": 0.04
-   },
-   {
-    "sym": "EIGEN",
-    "type": "PRE_ENTRY",
-    "ts": 1797773514,
-    "q": 9,
-    "entry": 0.0893,
-    "sl": 0.084521,
-    "riskPct": 5.4,
-    "tp1": 0.094079,
-    "tp2": 0.098857,
-    "exit": 0.084521,
-    "exitReason": "止损 -1.00R",
-    "holdBars": 5,
-    "mfeR": 0.13,
-    "maeR": -1.42,
-    "maxR": 0.13,
-    "finalR": -1
    }
   ]
  }
