@@ -142,7 +142,7 @@
 <script>
 const CFG={cooldownMs:{'5m':0,'15m':60*60e3,'1h':4*60*60e3,'4h':8*60*60e3,'1d':24*60*60e3},signalTF:'15m',stopATR:1.2,stopATRMax:1.5,tp1ATR:1.0,tp2ATR:2.5,entryMode:'limit',entryRetraceATR:0.75,fillWindow:{'5m':8,'15m':8,'1h':6,'4h':4,'1d':3},minRiskPct:0.2,maxRiskPct:8,scopeDailyMax:1,maxOpenSide:3,maxBars:{'5m':72,'15m':48,'1h':36,'4h':24,'1d':20},lowVolATR:{'5m':0.05,'15m':0.1,'1h':0.2,'4h':0.4,'1d':1.0},v22:{cand:2,a:3,s:4,coreDir:2,volSurge:1.5}};
 let symbol='BTC',tf='15m',ws=null,priceWS=null,last=null,htf={};let history=[];let lastSignal={buy:{key:'',time:0},sell:{key:'',time:0}};let chart=null,candle=null;let storedSignals=[];let serverSignals=[];let livePrice=null,liveChange=null;let lastScopeKey=null;   // [09-21 修复] last 中的数据对应的 scope；防止切币种/周期时用旧币K线给新 scope 记信号（曾产出 SOL|1d|2725.38，实为 ETH 价）
-const RULE_VER='v6-tp1half-20261223',RULE_NOTE='tp1-1.0r-half+tp2-2.5rr+limit-0.75atr+no-15m+buy-gate';
+const RULE_VER='v6b-cgate-20261223',RULE_NOTE='c-breakout-gate+ema-veto+no-15m+tp1-1.0r-half';
 const STORAGE_KEY='crypto_signal_pro_v21_signals';
 
 // ═══════════ [10-16] Binance 多域容灾（换网络/被墙也能扫）═══════════
@@ -460,8 +460,13 @@ function maybeSignal(side,score,d,conds){
   const key=`${symbol}|${tf}|${side}|${d.t[d.t.length-1]}`;let now=Date.now();
   // [12-23 哥令] ① 停推 15m（只保留 1h/4h/1d）；② 做多需 score>=4 且 1H/4H 趋势同为多头
   if(tf==='15m'||tf==='5m'){console.log(`[signal] 跳过 ${symbol}|${tf}：15m 已停推`);return}
-  if(side==='buy'&&(score<3||trend(htf['1h'])!=='多头'||trend(htf['4h'])!=='多头')){console.log(`[signal] 跳过 ${symbol}|${tf}|buy：做多门槛(score ${score}<3 或 1H/4H 未同向多头)`);return}
-  if(side==='sell'&&trend(htf['1h'])==='多头'){console.log(`[signal] 跳过 ${symbol}|${tf}|sell：1H 为多头，空单方向闸门拦截`);return}
+  // [12-23 哥令·自主定版] 以 C/Cs（收盘突破前 4 根高/低点）为主门槛，EMA 趋势只做反向否决：
+  // 依据 v5：非15m+C/Cs+反向否决 → n=68 均R +0.79 胜率46%（现门槛 n=86 +0.70）；C 成立 buy +0.43 / sell +0.80
+  const _C = Array.isArray(conds) ? conds.find(c=>c.cat==='C') : null;
+  const _t1 = trend(htf['1h']), _t4 = trend(htf['4h']);
+  if(!_C || !_C.score){console.log(`[signal] 跳过 ${symbol}|${tf}|${side}：未收盘突破前4根高/低点(C/Cs 未成立)`);return}
+  if(side==='buy'&&(_t1==='空头'||_t4==='空头')){console.log(`[signal] 跳过 ${symbol}|${tf}|buy：1H/4H 空头反向否决`);return}
+  if(side==='sell'&&(_t1==='多头'||_t4==='多头')){console.log(`[signal] 跳过 ${symbol}|${tf}|sell：1H/4H 多头反向否决`);return}
   const dup=storedSignals.find(x=>x.key===key);
   const prev=storedSignals.filter(x=>x.scope===storageScope()&&x.side===side).sort((a,b)=>b.createdAt-a.createdAt)[0];
   if(dup)return;
