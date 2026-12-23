@@ -1,6 +1,6 @@
 {
- "generated_at": 1797981303,
- "generated_str": "12-23 07:15",
+ "generated_at": 1797984903,
+ "generated_str": "12-23 08:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1797980704067,
+  "updated": 1797984302814,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 730,
+    "n": 731,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "ALGO",
+    "type": "PRE_ENTRY",
+    "ts": 1797977099,
+    "q": 8.5,
+    "entry": 0.1077,
+    "sl": 0.100604,
+    "riskPct": 6.6,
+    "tp1": 0.114796,
+    "tp2": 0.121893,
+    "exit": 0.1099,
+    "exitReason": "到期平仓 +0.31R",
+    "holdBars": 6,
+    "mfeR": 0.55,
+    "maeR": -0.16,
+    "maxR": 0.55,
+    "finalR": 0.31
+   },
    {
     "sym": "BANK",
     "type": "PRE_ENTRY",
@@ -445,24 +463,6 @@
     "type": "PRE_ENTRY",
     "ts": 1797924810,
     "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "币安人生",
-    "type": "PRE_ENTRY",
-    "ts": 1797913436,
-    "q": 9,
-    "entry": 0.5461,
-    "sl": 0.501854,
-    "riskPct": 8.1,
-    "tp1": 0.590346,
-    "tp2": 0.634593,
-    "exit": 0.5169,
-    "exitReason": "到期平仓 -0.66R",
-    "holdBars": 5,
-    "mfeR": 0,
-    "maeR": -0.71,
-    "maxR": 0,
-    "finalR": -0.66
    }
   ]
  }
