@@ -461,6 +461,7 @@ function maybeSignal(side,score,d,conds){
   // [12-23 哥令] ① 停推 15m（只保留 1h/4h/1d）；② 做多需 score>=4 且 1H/4H 趋势同为多头
   if(tf==='15m'||tf==='5m'){console.log(`[signal] 跳过 ${symbol}|${tf}：15m 已停推`);return}
   if(side==='buy'&&(score<3||trend(htf['1h'])!=='多头'||trend(htf['4h'])!=='多头')){console.log(`[signal] 跳过 ${symbol}|${tf}|buy：做多门槛(score ${score}<3 或 1H/4H 未同向多头)`);return}
+  if(side==='sell'&&trend(htf['1h'])==='多头'){console.log(`[signal] 跳过 ${symbol}|${tf}|sell：1H 为多头，空单方向闸门拦截`);return}
   const dup=storedSignals.find(x=>x.key===key);
   const prev=storedSignals.filter(x=>x.scope===storageScope()&&x.side===side).sort((a,b)=>b.createdAt-a.createdAt)[0];
   if(dup)return;
