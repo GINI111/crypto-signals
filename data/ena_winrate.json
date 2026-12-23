@@ -1,6 +1,6 @@
 {
- "generated_at": 1798042503,
- "generated_str": "12-24 00:15",
+ "generated_at": 1798046103,
+ "generated_str": "12-24 01:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,11 +22,11 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 961,
+   "n": 962,
    "rate1h": 43,
-   "avg1h": -0.22,
+   "avg1h": -0.23,
    "rate4h": 43,
-   "avg4h": -0.4,
+   "avg4h": -0.41,
    "rate24h": 41,
    "avg24h": -1.17
   },
@@ -44,6 +44,16 @@
   {
    "sym": "MON",
    "type": "PRE_ENTRY",
+   "ts": 1798039003,
+   "px": 0.008608,
+   "q": 9.5,
+   "r1h": -0.023467,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "MON",
+   "type": "PRE_ENTRY",
    "ts": 1798034640,
    "px": 0.008549,
    "q": 9.5,
@@ -58,7 +68,7 @@
    "px": 0.008566,
    "q": 9,
    "r1h": -0.004786,
-   "r4h": null,
+   "r4h": -0.018678,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": -0.010393,
    "r4h": -0.024499,
    "r24h": -0.088344
-  },
-  {
-   "sym": "ENA",
-   "type": "PRE_ENTRY",
-   "ts": 1797714208,
-   "px": 0.1309,
-   "q": 9.5,
-   "r1h": 0.044309,
-   "r4h": 0.009931,
-   "r24h": -0.03285
   }
  ],
  "replay": {
-  "updated": 1798041903871,
+  "updated": 1798045503144,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 737,
+    "n": 738,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "MON",
+    "type": "PRE_ENTRY",
+    "ts": 1798039003,
+    "q": 9.5,
+    "entry": 0.008608,
+    "sl": 0.007964,
+    "riskPct": 7.5,
+    "tp1": 0.009252,
+    "tp2": 0.009895,
+    "exit": 0.008456,
+    "exitReason": "到期平仓 -0.24R",
+    "holdBars": 5,
+    "mfeR": 0.11,
+    "maeR": -0.37,
+    "maxR": 0.11,
+    "finalR": -0.24
+   },
    {
     "sym": "MON",
     "type": "PRE_ENTRY",
@@ -505,12 +523,6 @@
     "maeR": -0.16,
     "maxR": 0.55,
     "finalR": 0.31
-   },
-   {
-    "sym": "BANK",
-    "type": "PRE_ENTRY",
-    "ts": 1797964902,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
