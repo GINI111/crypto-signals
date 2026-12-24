@@ -1,6 +1,6 @@
 {
- "generated_at": 1798118103,
- "generated_str": "12-24 21:15",
+ "generated_at": 1798121703,
+ "generated_str": "12-24 22:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,7 +22,7 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 971,
+   "n": 973,
    "rate1h": 43,
    "avg1h": -0.21,
    "rate4h": 43,
@@ -41,6 +41,26 @@
   }
  },
  "recent": [
+  {
+   "sym": "PUMP",
+   "type": "PRE_ENTRY",
+   "ts": 1798117052,
+   "px": 0.002993,
+   "q": 9,
+   "r1h": -0.002339,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "WLD",
+   "type": "PRE_ENTRY",
+   "ts": 1798115615,
+   "px": 0.2687,
+   "q": 8.5,
+   "r1h": -0.012281,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "INJ",
    "type": "PRE_ENTRY",
@@ -88,7 +108,7 @@
    "px": 0.001158,
    "q": 10,
    "r1h": 0.141623,
-   "r4h": null,
+   "r4h": -0.016408,
    "r24h": null
   },
   {
@@ -98,7 +118,7 @@
    "px": 0.002972,
    "q": 8.5,
    "r1h": 0.005384,
-   "r4h": null,
+   "r4h": 0.004711,
    "r24h": null
   },
   {
@@ -149,7 +169,7 @@
    "q": 9.5,
    "r1h": 0.00772,
    "r4h": -0.035794,
-   "r24h": null
+   "r24h": 0.005264
   },
   {
    "sym": "MON",
@@ -320,30 +340,10 @@
    "r1h": -0.024237,
    "r4h": -0.018501,
    "r24h": -0.098057
-  },
-  {
-   "sym": "STRK",
-   "type": "PRE_ENTRY",
-   "ts": 1797797249,
-   "px": 0.05481,
-   "q": 9,
-   "r1h": -0.012042,
-   "r4h": -0.023171,
-   "r24h": -0.099252
-  },
-  {
-   "sym": "STRK",
-   "type": "PRE_ENTRY",
-   "ts": 1797793321,
-   "px": 0.05368,
-   "q": 8,
-   "r1h": 0.018443,
-   "r4h": -0.004098,
-   "r24h": -0.067064
   }
  ],
  "replay": {
-  "updated": 1798117504833,
+  "updated": 1798121105421,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,8 +363,8 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 744,
-    "winRate": 44,
+    "n": 747,
+    "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.32,
     "avgMae": -0.29,
@@ -380,6 +380,60 @@
    }
   },
   "last": [
+   {
+    "sym": "PUMP",
+    "type": "PRE_ENTRY",
+    "ts": 1798117052,
+    "q": 9,
+    "entry": 0.002993,
+    "sl": 0.002759,
+    "riskPct": 7.8,
+    "tp1": 0.003227,
+    "tp2": 0.00346,
+    "exit": 0.002986,
+    "exitReason": "到期平仓 -0.03R",
+    "holdBars": 5,
+    "mfeR": 0.09,
+    "maeR": -0.15,
+    "maxR": 0.09,
+    "finalR": -0.03
+   },
+   {
+    "sym": "WLD",
+    "type": "PRE_ENTRY",
+    "ts": 1798115615,
+    "q": 8.5,
+    "entry": 0.2687,
+    "sl": 0.254057,
+    "riskPct": 5.4,
+    "tp1": 0.283343,
+    "tp2": 0.297986,
+    "exit": 0.2653,
+    "exitReason": "到期平仓 -0.23R",
+    "holdBars": 6,
+    "mfeR": 0.27,
+    "maeR": -0.25,
+    "maxR": 0.27,
+    "finalR": -0.23
+   },
+   {
+    "sym": "INJ",
+    "type": "PRE_ENTRY",
+    "ts": 1798113762,
+    "q": 8.5,
+    "entry": 5.358,
+    "sl": 4.935714,
+    "riskPct": 7.9,
+    "tp1": 5.780286,
+    "tp2": 6.202571,
+    "exit": 5.264,
+    "exitReason": "到期平仓 -0.22R",
+    "holdBars": 6,
+    "mfeR": 0,
+    "maeR": -0.22,
+    "maxR": 0,
+    "finalR": -0.22
+   },
    {
     "sym": "PUMP",
     "type": "PRE_ENTRY",
@@ -457,48 +511,6 @@
     "maeR": 0,
     "maxR": 0.35,
     "finalR": 0.1
-   },
-   {
-    "sym": "ZIL",
-    "type": "PRE_ENTRY",
-    "ts": 1798103061,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "UNI",
-    "type": "PRE_ENTRY",
-    "ts": 1798103048,
-    "q": 8.5,
-    "entry": 4.54,
-    "sl": 4.355143,
-    "riskPct": 4.1,
-    "tp1": 4.724857,
-    "tp2": 4.909714,
-    "exit": 4.529,
-    "exitReason": "到期平仓 -0.06R",
-    "holdBars": 6,
-    "mfeR": 0.03,
-    "maeR": -0.15,
-    "maxR": 0.03,
-    "finalR": -0.06
-   },
-   {
-    "sym": "PUMP",
-    "type": "PRE_ENTRY",
-    "ts": 1798099356,
-    "q": 8.5,
-    "entry": 0.002917,
-    "sl": 0.00273,
-    "riskPct": 6.4,
-    "tp1": 0.003104,
-    "tp2": 0.003291,
-    "exit": 0.002988,
-    "exitReason": "到期平仓 +0.38R",
-    "holdBars": 6,
-    "mfeR": 0.41,
-    "maeR": -0.16,
-    "maxR": 0.41,
-    "finalR": 0.38
    }
   ]
  }
