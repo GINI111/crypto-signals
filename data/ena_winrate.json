@@ -1,6 +1,6 @@
 {
- "generated_at": 1798128903,
- "generated_str": "12-25 00:15",
+ "generated_at": 1798132503,
+ "generated_str": "12-25 01:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -78,7 +78,7 @@
    "px": 0.002993,
    "q": 9,
    "r1h": -0.002339,
-   "r4h": null,
+   "r4h": 0.020715,
    "r24h": null
   },
   {
@@ -88,7 +88,7 @@
    "px": 0.2687,
    "q": 8.5,
    "r1h": -0.012281,
-   "r4h": null,
+   "r4h": -0.014142,
    "r24h": null
   },
   {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1798128304585,
+  "updated": 1798131902266,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 748,
+    "n": 750,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,42 @@
    }
   },
   "last": [
+   {
+    "sym": "HBAR",
+    "type": "PRE_ENTRY",
+    "ts": 1798125114,
+    "q": 9.5,
+    "entry": 0.04846,
+    "sl": 0.046063,
+    "riskPct": 4.9,
+    "tp1": 0.050857,
+    "tp2": 0.053254,
+    "exit": 0.04835,
+    "exitReason": "到期平仓 -0.05R",
+    "holdBars": 6,
+    "mfeR": 0.05,
+    "maeR": -0.25,
+    "maxR": 0.05,
+    "finalR": -0.05
+   },
+   {
+    "sym": "PUMP",
+    "type": "PRE_ENTRY",
+    "ts": 1798124479,
+    "q": 9,
+    "entry": 0.003007,
+    "sl": 0.002867,
+    "riskPct": 4.6,
+    "tp1": 0.003147,
+    "tp2": 0.003287,
+    "exit": 0.003043,
+    "exitReason": "到期平仓 +0.26R",
+    "holdBars": 6,
+    "mfeR": 0.79,
+    "maeR": 0,
+    "maxR": 0.79,
+    "finalR": 0.26
+   },
    {
     "sym": "PUMP",
     "type": "PRE_ENTRY",
@@ -487,30 +523,6 @@
     "maeR": -0.38,
     "maxR": 0.15,
     "finalR": 0.05
-   },
-   {
-    "sym": "PUMP",
-    "type": "PRE_ENTRY",
-    "ts": 1798109647,
-    "q": 9,
-    "entry": 0.003015,
-    "sl": 0.002726,
-    "riskPct": 9.6,
-    "tp1": 0.003304,
-    "tp2": 0.003593,
-    "exit": 0.002999,
-    "exitReason": "到期平仓 -0.06R",
-    "holdBars": 5,
-    "mfeR": 0.06,
-    "maeR": -0.12,
-    "maxR": 0.06,
-    "finalR": -0.06
-   },
-   {
-    "sym": "ZIL",
-    "type": "PRE_ENTRY",
-    "ts": 1798107176,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
