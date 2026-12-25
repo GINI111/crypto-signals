@@ -1,6 +1,6 @@
 {
- "generated_at": 1798157704,
- "generated_str": "12-25 08:15",
+ "generated_at": 1798161304,
+ "generated_str": "12-25 09:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,7 +22,7 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 980,
+   "n": 981,
    "rate1h": 43,
    "avg1h": -0.21,
    "rate4h": 43,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "PUMP",
+   "type": "PRE_ENTRY",
+   "ts": 1798154905,
+   "px": 0.003144,
+   "q": 8,
+   "r1h": 0.023537,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "STRK",
    "type": "PRE_ENTRY",
@@ -330,20 +340,10 @@
    "r1h": -0.007634,
    "r4h": 0.122137,
    "r24h": -0.045802
-  },
-  {
-   "sym": "GTC",
-   "type": "PRE_ENTRY",
-   "ts": 1797940486,
-   "px": 0.11147,
-   "q": 8.5,
-   "r1h": -0.073832,
-   "r4h": -0.107024,
-   "r24h": -0.124787
   }
  ],
  "replay": {
-  "updated": 1798157105338,
+  "updated": 1798160702485,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 754,
+    "n": 755,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "PUMP",
+    "type": "PRE_ENTRY",
+    "ts": 1798154905,
+    "q": 8,
+    "entry": 0.003144,
+    "sl": 0.002966,
+    "riskPct": 5.7,
+    "tp1": 0.003322,
+    "tp2": 0.003501,
+    "exit": 0.003238,
+    "exitReason": "到期平仓 +0.53R",
+    "holdBars": 5,
+    "mfeR": 0.74,
+    "maeR": -0.02,
+    "maxR": 0.74,
+    "finalR": 0.53
+   },
    {
     "sym": "STRK",
     "type": "PRE_ENTRY",
@@ -505,24 +523,6 @@
     "maeR": -0.16,
     "maxR": 0.65,
     "finalR": 0.61
-   },
-   {
-    "sym": "PUMP",
-    "type": "PRE_ENTRY",
-    "ts": 1798117052,
-    "q": 9,
-    "entry": 0.002993,
-    "sl": 0.002759,
-    "riskPct": 7.8,
-    "tp1": 0.003227,
-    "tp2": 0.00346,
-    "exit": 0.002986,
-    "exitReason": "到期平仓 -0.03R",
-    "holdBars": 5,
-    "mfeR": 0.09,
-    "maeR": -0.15,
-    "maxR": 0.09,
-    "finalR": -0.03
    }
   ]
  }
