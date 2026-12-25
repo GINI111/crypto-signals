@@ -1,6 +1,6 @@
 {
- "generated_at": 1798197303,
- "generated_str": "12-25 19:15",
+ "generated_at": 1798200904,
+ "generated_str": "12-25 20:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,7 +22,7 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 988,
+   "n": 989,
    "rate1h": 43,
    "avg1h": -0.21,
    "rate4h": 43,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "AERO",
+   "type": "PRE_ENTRY",
+   "ts": 1798196529,
+   "px": 0.428,
+   "q": 9,
+   "r1h": -0.009346,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "STRK",
    "type": "PRE_ENTRY",
@@ -219,7 +229,7 @@
    "q": 8.5,
    "r1h": -0.014184,
    "r4h": -0.011945,
-   "r24h": null
+   "r24h": -0.017544
   },
   {
    "sym": "PUMP",
@@ -229,7 +239,7 @@
    "q": 9,
    "r1h": 0.000667,
    "r4h": 0.01934,
-   "r24h": null
+   "r24h": 0.037346
   },
   {
    "sym": "WLD",
@@ -330,20 +340,10 @@
    "r1h": -0.004786,
    "r4h": -0.018678,
    "r24h": 0.014709
-  },
-  {
-   "sym": "ALGO",
-   "type": "PRE_ENTRY",
-   "ts": 1797998271,
-   "px": 0.1086,
-   "q": 9,
-   "r1h": -0.001842,
-   "r4h": -0.012891,
-   "r24h": -0.012891
   }
  ],
  "replay": {
-  "updated": 1798196703104,
+  "updated": 1798200304320,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
