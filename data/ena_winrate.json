@@ -1,6 +1,6 @@
 {
- "generated_at": 1798251303,
- "generated_str": "12-26 10:15",
+ "generated_at": 1798254903,
+ "generated_str": "12-26 11:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -89,7 +89,7 @@
    "q": 9,
    "r1h": -0.013287,
    "r4h": -0.015501,
-   "r24h": null
+   "r24h": -0.004429
   },
   {
    "sym": "ZEC",
@@ -99,7 +99,7 @@
    "q": 9,
    "r1h": 0.013741,
    "r4h": 0.008542,
-   "r24h": null
+   "r24h": -0.004828
   },
   {
    "sym": "PUMP",
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1798250703352,
+  "updated": 1798254302881,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
