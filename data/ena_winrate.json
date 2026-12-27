@@ -1,6 +1,6 @@
 {
- "generated_at": 1798384503,
- "generated_str": "12-27 23:15",
+ "generated_at": 1798388103,
+ "generated_str": "12-28 00:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1798383904118,
+  "updated": 1798387503677,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -380,6 +380,12 @@
    }
   },
   "last": [
+   {
+    "sym": "SAHARA",
+    "type": "PRE_ENTRY",
+    "ts": 1798380142,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
    {
     "sym": "AIGENSYN",
     "type": "PRE_ENTRY",
@@ -505,24 +511,6 @@
     "maeR": -0.07,
     "maxR": 0.24,
     "finalR": 0.14
-   },
-   {
-    "sym": "PUMP",
-    "type": "PRE_ENTRY",
-    "ts": 1798164374,
-    "q": 9.5,
-    "entry": 0.003227,
-    "sl": 0.002961,
-    "riskPct": 8.2,
-    "tp1": 0.003493,
-    "tp2": 0.003759,
-    "exit": 0.003111,
-    "exitReason": "到期平仓 -0.44R",
-    "holdBars": 6,
-    "mfeR": 0.03,
-    "maeR": -0.45,
-    "maxR": 0.03,
-    "finalR": -0.44
    }
   ]
  }
