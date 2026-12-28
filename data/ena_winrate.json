@@ -1,6 +1,6 @@
 {
- "generated_at": 1798449303,
- "generated_str": "12-28 17:15",
+ "generated_at": 1798452903,
+ "generated_str": "12-28 18:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,10 +22,10 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 997,
+   "n": 998,
    "rate1h": 43,
    "avg1h": -0.22,
-   "rate4h": 42,
+   "rate4h": 43,
    "avg4h": -0.42,
    "rate24h": 41,
    "avg24h": -1.17
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "HOME",
+   "type": "PRE_ENTRY",
+   "ts": 1798449301,
+   "px": 0.00989,
+   "q": 9,
+   "r1h": 0.024267,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "HOME",
    "type": "PRE_ENTRY",
@@ -68,7 +78,7 @@
    "px": 0.00947,
    "q": 8,
    "r1h": -0.006336,
-   "r4h": null,
+   "r4h": 0.038015,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": -0.0082,
    "r4h": -0.013045,
    "r24h": -0.019381
-  },
-  {
-   "sym": "PUMP",
-   "type": "PRE_ENTRY",
-   "ts": 1798109647,
-   "px": 0.003015,
-   "q": 9,
-   "r1h": -0.008955,
-   "r4h": -0.002653,
-   "r24h": 0.033167
   }
  ],
  "replay": {
-  "updated": 1798448703723,
+  "updated": 1798452304095,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,10 +363,10 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 768,
+    "n": 769,
     "winRate": 43,
-    "avgR": -0.02,
-    "avgMfe": 0.31,
+    "avgR": -0.01,
+    "avgMfe": 0.32,
     "avgMae": -0.29,
     "avgHoldMin": 105
    },
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "HOME",
+    "type": "PRE_ENTRY",
+    "ts": 1798445380,
+    "q": 8.5,
+    "entry": 0.00953,
+    "sl": 0.009039,
+    "riskPct": 5.2,
+    "tp1": 0.010021,
+    "tp2": 0.010512,
+    "exit": 0.00972,
+    "exitReason": "止损 +0.39R",
+    "holdBars": 6,
+    "mfeR": 1.22,
+    "maeR": -0.26,
+    "maxR": 1.22,
+    "finalR": 0.51
+   },
    {
     "sym": "HOME",
     "type": "PRE_ENTRY",
@@ -481,24 +499,6 @@
     "maeR": -0.71,
     "maxR": 0.06,
     "finalR": -0.63
-   },
-   {
-    "sym": "AERO",
-    "type": "PRE_ENTRY",
-    "ts": 1798196529,
-    "q": 9,
-    "entry": 0.428,
-    "sl": 0.402529,
-    "riskPct": 6,
-    "tp1": 0.453471,
-    "tp2": 0.478943,
-    "exit": 0.4244,
-    "exitReason": "到期平仓 -0.14R",
-    "holdBars": 6,
-    "mfeR": 0,
-    "maeR": -0.26,
-    "maxR": 0,
-    "finalR": -0.14
    }
   ]
  }
