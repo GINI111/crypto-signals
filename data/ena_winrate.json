@@ -1,6 +1,6 @@
 {
- "generated_at": 1798445704,
- "generated_str": "12-28 16:15",
+ "generated_at": 1798449303,
+ "generated_str": "12-28 17:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,7 +22,7 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 996,
+   "n": 997,
    "rate1h": 43,
    "avg1h": -0.22,
    "rate4h": 42,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "HOME",
+   "type": "PRE_ENTRY",
+   "ts": 1798445380,
+   "px": 0.00953,
+   "q": 8.5,
+   "r1h": 0.034627,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "HOME",
    "type": "PRE_ENTRY",
@@ -330,20 +340,10 @@
    "r1h": -0.008955,
    "r4h": -0.002653,
    "r24h": 0.033167
-  },
-  {
-   "sym": "ZIL",
-   "type": "PRE_ENTRY",
-   "ts": 1798107176,
-   "px": 0.001158,
-   "q": 10,
-   "r1h": 0.141623,
-   "r4h": -0.016408,
-   "r24h": -0.120035
   }
  ],
  "replay": {
-  "updated": 1798445104490,
+  "updated": 1798448703723,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 767,
+    "n": 768,
     "winRate": 43,
     "avgR": -0.02,
     "avgMfe": 0.31,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "HOME",
+    "type": "PRE_ENTRY",
+    "ts": 1798441252,
+    "q": 9,
+    "entry": 0.00968,
+    "sl": 0.008946,
+    "riskPct": 7.6,
+    "tp1": 0.010414,
+    "tp2": 0.011149,
+    "exit": 0.00961,
+    "exitReason": "到期平仓 -0.10R",
+    "holdBars": 6,
+    "mfeR": 0.01,
+    "maeR": -0.54,
+    "maxR": 0.01,
+    "finalR": -0.1
+   },
    {
     "sym": "HOME",
     "type": "PRE_ENTRY",
@@ -481,24 +499,6 @@
     "maeR": -0.26,
     "maxR": 0,
     "finalR": -0.14
-   },
-   {
-    "sym": "STRK",
-    "type": "PRE_ENTRY",
-    "ts": 1798176707,
-    "q": 8,
-    "entry": 0.0667,
-    "sl": 0.063821,
-    "riskPct": 4.3,
-    "tp1": 0.069579,
-    "tp2": 0.072458,
-    "exit": 0.063821,
-    "exitReason": "止损 -1.00R",
-    "holdBars": 2,
-    "mfeR": 0,
-    "maeR": -1.11,
-    "maxR": 0,
-    "finalR": -1
    }
   ]
  }
