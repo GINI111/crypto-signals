@@ -1,6 +1,6 @@
 {
- "generated_at": 1798560903,
- "generated_str": "12-30 00:15",
+ "generated_at": 1798564504,
+ "generated_str": "12-30 01:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1798560304362,
+  "updated": 1798563903988,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,8 +363,8 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 774,
-    "winRate": 44,
+    "n": 775,
+    "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.32,
     "avgMae": -0.29,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "PENGU",
+    "type": "PRE_ENTRY",
+    "ts": 1798556431,
+    "q": 8.5,
+    "entry": 0.003505,
+    "sl": 0.003161,
+    "riskPct": 9.8,
+    "tp1": 0.003849,
+    "tp2": 0.004193,
+    "exit": 0.003394,
+    "exitReason": "到期平仓 -0.32R",
+    "holdBars": 6,
+    "mfeR": 0.1,
+    "maeR": -0.38,
+    "maxR": 0.1,
+    "finalR": -0.32
+   },
    {
     "sym": "BARD",
     "type": "PRE_ENTRY",
@@ -493,24 +511,6 @@
     "maeR": -0.26,
     "maxR": 1.22,
     "finalR": 0.51
-   },
-   {
-    "sym": "HOME",
-    "type": "PRE_ENTRY",
-    "ts": 1798441252,
-    "q": 9,
-    "entry": 0.00968,
-    "sl": 0.008946,
-    "riskPct": 7.6,
-    "tp1": 0.010414,
-    "tp2": 0.011149,
-    "exit": 0.00961,
-    "exitReason": "到期平仓 -0.10R",
-    "holdBars": 6,
-    "mfeR": 0.01,
-    "maeR": -0.54,
-    "maxR": 0.01,
-    "finalR": -0.1
    }
   ]
  }
