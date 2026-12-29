@@ -1,6 +1,6 @@
 {
- "generated_at": 1798506903,
- "generated_str": "12-29 09:15",
+ "generated_at": 1798514103,
+ "generated_str": "12-29 11:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,13 +22,13 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 999,
+   "n": 1000,
    "rate1h": 43,
    "avg1h": -0.2,
    "rate4h": 43,
    "avg4h": -0.34,
    "rate24h": 41,
-   "avg24h": -1.12
+   "avg24h": -1.08
   },
   "EARLY": {
    "n": 46,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "BARD",
+   "type": "PRE_ENTRY",
+   "ts": 1798505398,
+   "px": 0.0931,
+   "q": 9.5,
+   "r1h": 0.021482,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "HOME",
    "type": "PRE_ENTRY",
@@ -99,7 +109,7 @@
    "q": 9,
    "r1h": 0.023529,
    "r4h": 0.020321,
-   "r24h": null
+   "r24h": 0.433155
   },
   {
    "sym": "HOME",
@@ -330,20 +340,10 @@
    "r1h": -0.014184,
    "r4h": -0.011945,
    "r24h": -0.017544
-  },
-  {
-   "sym": "PUMP",
-   "type": "PRE_ENTRY",
-   "ts": 1798113345,
-   "px": 0.002999,
-   "q": 9,
-   "r1h": 0.000667,
-   "r4h": 0.01934,
-   "r24h": 0.037346
   }
  ],
  "replay": {
-  "updated": 1798506302697,
+  "updated": 1798513503747,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,8 +363,8 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 771,
-    "winRate": 43,
+    "n": 772,
+    "winRate": 44,
     "avgR": -0.01,
     "avgMfe": 0.32,
     "avgMae": -0.29,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "BARD",
+    "type": "PRE_ENTRY",
+    "ts": 1798505398,
+    "q": 9.5,
+    "entry": 0.0931,
+    "sl": 0.086257,
+    "riskPct": 7.4,
+    "tp1": 0.099943,
+    "tp2": 0.106786,
+    "exit": 0.0956,
+    "exitReason": "到期平仓 +0.37R",
+    "holdBars": 5,
+    "mfeR": 0.42,
+    "maeR": -0.03,
+    "maxR": 0.42,
+    "finalR": 0.37
+   },
    {
     "sym": "HOME",
     "type": "PRE_ENTRY",
@@ -492,12 +510,6 @@
     "sym": "HOME",
     "type": "PRE_ENTRY",
     "ts": 1798419701,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "SAHARA",
-    "type": "PRE_ENTRY",
-    "ts": 1798380142,
     "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
