@@ -1,6 +1,6 @@
 {
- "generated_at": 1798665303,
- "generated_str": "12-31 05:15",
+ "generated_at": 1798668903,
+ "generated_str": "12-31 06:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,7 +22,7 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 1029,
+   "n": 1030,
    "rate1h": 43,
    "avg1h": -0.2,
    "rate4h": 43,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "STRK",
+   "type": "PRE_ENTRY",
+   "ts": 1798661838,
+   "px": 0.07317,
+   "q": 10,
+   "r1h": -0.028427,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "ZAMA",
    "type": "RETEST",
@@ -68,7 +78,7 @@
    "px": 0.03575,
    "q": 10,
    "r1h": 0.019301,
-   "r4h": null,
+   "r4h": -0.003357,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": -0.02454,
    "r4h": -0.03681,
    "r24h": 0.010225
-  },
-  {
-   "sym": "BARD",
-   "type": "PRE_ENTRY",
-   "ts": 1798511391,
-   "px": 0.0942,
-   "q": 9.5,
-   "r1h": 0.070064,
-   "r4h": -0.0138,
-   "r24h": 0.059448
   }
  ],
  "replay": {
-  "updated": 1798664704281,
+  "updated": 1798668303837,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -371,15 +371,39 @@
     "avgHoldMin": 105
    },
    "RETEST": {
-    "n": 19,
-    "winRate": 32,
-    "avgR": -0.14,
-    "avgMfe": 0.55,
-    "avgMae": -0.55,
-    "avgHoldMin": 141
+    "n": 20,
+    "winRate": 30,
+    "avgR": -0.17,
+    "avgMfe": 0.52,
+    "avgMae": -0.57,
+    "avgHoldMin": 138
    }
   },
   "last": [
+   {
+    "sym": "STRK",
+    "type": "PRE_ENTRY",
+    "ts": 1798661838,
+    "skip": "风险>10% 放弃交易（不扩大止损）"
+   },
+   {
+    "sym": "ZAMA",
+    "type": "RETEST",
+    "ts": 1798660810,
+    "q": 10,
+    "entry": 0.03611,
+    "sl": 0.034757,
+    "riskPct": 3.7,
+    "tp1": 0.037463,
+    "tp2": 0.038816,
+    "exit": 0.03532,
+    "exitReason": "到期平仓 -0.58R",
+    "holdBars": 6,
+    "mfeR": 0,
+    "maeR": -0.95,
+    "maxR": 0,
+    "finalR": -0.58
+   },
    {
     "sym": "STRK",
     "type": "PRE_ENTRY",
@@ -463,30 +487,6 @@
     "maeR": -0.61,
     "maxR": 0.24,
     "finalR": -0.27
-   },
-   {
-    "sym": "NEAR",
-    "type": "PRE_ENTRY",
-    "ts": 1798639418,
-    "q": 9,
-    "entry": 2.467,
-    "sl": 2.292964,
-    "riskPct": 7.1,
-    "tp1": 2.641036,
-    "tp2": 2.815071,
-    "exit": 2.432,
-    "exitReason": "到期平仓 -0.20R",
-    "holdBars": 6,
-    "mfeR": 0.18,
-    "maeR": -0.24,
-    "maxR": 0.18,
-    "finalR": -0.2
-   },
-   {
-    "sym": "ZAMA",
-    "type": "PRE_ENTRY",
-    "ts": 1798638379,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
