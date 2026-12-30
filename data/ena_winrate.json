@@ -1,6 +1,6 @@
 {
- "generated_at": 1798661703,
- "generated_str": "12-31 04:15",
+ "generated_at": 1798665303,
+ "generated_str": "12-31 05:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -13,9 +13,9 @@
    "avg24h": 11.67
   },
   "RETEST": {
-   "n": 19,
-   "rate1h": 53,
-   "avg1h": 0.32,
+   "n": 20,
+   "rate1h": 50,
+   "avg1h": 0.16,
    "rate4h": 42,
    "avg4h": -1.38,
    "rate24h": 42,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "ZAMA",
+   "type": "RETEST",
+   "ts": 1798660810,
+   "px": 0.03611,
+   "q": 10,
+   "r1h": -0.028524,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "STRK",
    "type": "PRE_ENTRY",
@@ -68,7 +78,7 @@
    "px": 0.03586,
    "q": 10,
    "r1h": -0.003625,
-   "r4h": null,
+   "r4h": -0.010318,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": 0.070064,
    "r4h": -0.0138,
    "r24h": 0.059448
-  },
-  {
-   "sym": "BARD",
-   "type": "PRE_ENTRY",
-   "ts": 1798505398,
-   "px": 0.0931,
-   "q": 9.5,
-   "r1h": 0.021482,
-   "r4h": 0.044039,
-   "r24h": 0.131042
   }
  ],
  "replay": {
-  "updated": 1798661104995,
+  "updated": 1798664704281,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
