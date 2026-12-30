@@ -1,6 +1,6 @@
 {
- "generated_at": 1798654503,
- "generated_str": "12-31 02:15",
+ "generated_at": 1798658104,
+ "generated_str": "12-31 03:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,13 +22,13 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 1027,
+   "n": 1028,
    "rate1h": 43,
    "avg1h": -0.2,
    "rate4h": 43,
-   "avg4h": -0.33,
+   "avg4h": -0.34,
    "rate24h": 42,
-   "avg24h": -0.87
+   "avg24h": -0.82
   },
   "EARLY": {
    "n": 46,
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "ZAMA",
+   "type": "PRE_ENTRY",
+   "ts": 1798653134,
+   "px": 0.03575,
+   "q": 10,
+   "r1h": 0.019301,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "ZAMA",
    "type": "PRE_ENTRY",
@@ -68,7 +78,7 @@
    "px": 2.487,
    "q": 9,
    "r1h": -0.029353,
-   "r4h": null,
+   "r4h": -0.014877,
    "r24h": null
   },
   {
@@ -78,7 +88,7 @@
    "px": 958.7,
    "q": 9.5,
    "r1h": -0.013456,
-   "r4h": null,
+   "r4h": -0.018045,
    "r24h": null
   },
   {
@@ -259,7 +269,7 @@
    "q": 8,
    "r1h": 0.058992,
    "r4h": 0.011741,
-   "r24h": null
+   "r24h": 0.424685
   },
   {
    "sym": "PENGU",
@@ -330,20 +340,10 @@
    "r1h": 0.179359,
    "r4h": 0.211423,
    "r24h": 0.344689
-  },
-  {
-   "sym": "HOME",
-   "type": "PRE_ENTRY",
-   "ts": 1798449301,
-   "px": 0.00989,
-   "q": 9,
-   "r1h": 0.024267,
-   "r4h": 0.203236,
-   "r24h": 0.346815
   }
  ],
  "replay": {
-  "updated": 1798653904574,
+  "updated": 1798657504786,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 788,
+    "n": 789,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "ZAMA",
+    "type": "PRE_ENTRY",
+    "ts": 1798653134,
+    "q": 10,
+    "entry": 0.03575,
+    "sl": 0.034053,
+    "riskPct": 4.7,
+    "tp1": 0.037447,
+    "tp2": 0.039144,
+    "exit": 0.03625,
+    "exitReason": "到期平仓 +0.29R",
+    "holdBars": 5,
+    "mfeR": 0.48,
+    "maeR": -0.06,
+    "maxR": 0.48,
+    "finalR": 0.29
+   },
    {
     "sym": "ZAMA",
     "type": "PRE_ENTRY",
@@ -481,12 +499,6 @@
     "maeR": -0.28,
     "maxR": 0.75,
     "finalR": 0.3
-   },
-   {
-    "sym": "ZAMA",
-    "type": "PRE_ENTRY",
-    "ts": 1798634203,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
  }
