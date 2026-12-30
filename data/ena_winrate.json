@@ -1,6 +1,6 @@
 {
- "generated_at": 1798650903,
- "generated_str": "12-31 01:15",
+ "generated_at": 1798654503,
+ "generated_str": "12-31 02:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,11 +22,11 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 1026,
+   "n": 1027,
    "rate1h": 43,
    "avg1h": -0.2,
    "rate4h": 43,
-   "avg4h": -0.34,
+   "avg4h": -0.33,
    "rate24h": 42,
    "avg24h": -0.87
   },
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "ZAMA",
+   "type": "PRE_ENTRY",
+   "ts": 1798649413,
+   "px": 0.03586,
+   "q": 10,
+   "r1h": -0.003625,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "STRK",
    "type": "PRE_ENTRY",
@@ -78,7 +88,7 @@
    "px": 2.467,
    "q": 9,
    "r1h": -0.007702,
-   "r4h": null,
+   "r4h": -0.023105,
    "r24h": null
   },
   {
@@ -88,7 +98,7 @@
    "px": 0.03484,
    "q": 8,
    "r1h": 0.029277,
-   "r4h": null,
+   "r4h": 0.025545,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": 0.024267,
    "r4h": 0.203236,
    "r24h": 0.346815
-  },
-  {
-   "sym": "HOME",
-   "type": "PRE_ENTRY",
-   "ts": 1798445380,
-   "px": 0.00953,
-   "q": 8.5,
-   "r1h": 0.034627,
-   "r4h": 0.251836,
-   "r24h": 0.396642
   }
  ],
  "replay": {
-  "updated": 1798650302128,
+  "updated": 1798653904574,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 787,
+    "n": 788,
     "winRate": 43,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "ZAMA",
+    "type": "PRE_ENTRY",
+    "ts": 1798649413,
+    "q": 10,
+    "entry": 0.03586,
+    "sl": 0.034018,
+    "riskPct": 5.1,
+    "tp1": 0.037702,
+    "tp2": 0.039544,
+    "exit": 0.03577,
+    "exitReason": "到期平仓 -0.05R",
+    "holdBars": 5,
+    "mfeR": 0.12,
+    "maeR": -0.45,
+    "maxR": 0.12,
+    "finalR": -0.05
+   },
    {
     "sym": "STRK",
     "type": "PRE_ENTRY",
@@ -468,12 +486,6 @@
     "sym": "ZAMA",
     "type": "PRE_ENTRY",
     "ts": 1798634203,
-    "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "STRK",
-    "type": "PRE_ENTRY",
-    "ts": 1798631468,
     "skip": "风险>10% 放弃交易（不扩大止损）"
    }
   ]
