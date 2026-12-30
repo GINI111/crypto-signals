@@ -1,6 +1,6 @@
 {
- "generated_at": 1798625704,
- "generated_str": "12-30 18:15",
+ "generated_at": 1798629304,
+ "generated_str": "12-30 19:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,9 +22,9 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 1012,
+   "n": 1014,
    "rate1h": 43,
-   "avg1h": -0.21,
+   "avg1h": -0.2,
    "rate4h": 43,
    "avg4h": -0.36,
    "rate24h": 42,
@@ -41,6 +41,26 @@
   }
  },
  "recent": [
+  {
+   "sym": "STRK",
+   "type": "PRE_ENTRY",
+   "ts": 1798625041,
+   "px": 0.06434,
+   "q": 8.5,
+   "r1h": 0.031396,
+   "r4h": null,
+   "r24h": null
+  },
+  {
+   "sym": "ZEC",
+   "type": "PRE_ENTRY",
+   "ts": 1798623582,
+   "px": 935.5,
+   "q": 9,
+   "r1h": 0.013469,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "HOME",
    "type": "PRE_ENTRY",
@@ -78,7 +98,7 @@
    "px": 935.2,
    "q": 9,
    "r1h": 0.015184,
-   "r4h": null,
+   "r4h": 0.007913,
    "r24h": null
   },
   {
@@ -88,7 +108,7 @@
    "px": 0.01604,
    "q": 9,
    "r1h": -0.041147,
-   "r4h": null,
+   "r4h": -0.082918,
    "r24h": null
   },
   {
@@ -320,30 +340,10 @@
    "r1h": 0.013741,
    "r4h": 0.008542,
    "r24h": -0.004828
-  },
-  {
-   "sym": "PUMP",
-   "type": "PRE_ENTRY",
-   "ts": 1798164374,
-   "px": 0.003227,
-   "q": 9.5,
-   "r1h": -0.02603,
-   "r4h": -0.035327,
-   "r24h": -0.015184
-  },
-  {
-   "sym": "ZEC",
-   "type": "PRE_ENTRY",
-   "ts": 1798160460,
-   "px": 811.6,
-   "q": 9,
-   "r1h": 0.001109,
-   "r4h": -0.000246,
-   "r24h": 0.00308
   }
  ],
  "replay": {
-  "updated": 1798625104502,
+  "updated": 1798628704233,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,8 +363,8 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 778,
-    "winRate": 43,
+    "n": 779,
+    "winRate": 44,
     "avgR": -0.01,
     "avgMfe": 0.32,
     "avgMae": -0.29,
@@ -380,6 +380,24 @@
    }
   },
   "last": [
+   {
+    "sym": "ZEC",
+    "type": "PRE_ENTRY",
+    "ts": 1798623582,
+    "q": 9,
+    "entry": 935.5,
+    "sl": 861.410714,
+    "riskPct": 7.9,
+    "tp1": 1009.589286,
+    "tp2": 1083.678571,
+    "exit": 941,
+    "exitReason": "到期平仓 +0.07R",
+    "holdBars": 6,
+    "mfeR": 0.21,
+    "maeR": -0.13,
+    "maxR": 0.21,
+    "finalR": 0.07
+   },
    {
     "sym": "HOME",
     "type": "PRE_ENTRY",
@@ -445,24 +463,6 @@
     "type": "PRE_ENTRY",
     "ts": 1798570890,
     "skip": "风险>10% 放弃交易（不扩大止损）"
-   },
-   {
-    "sym": "PENGU",
-    "type": "PRE_ENTRY",
-    "ts": 1798560986,
-    "q": 8.5,
-    "entry": 0.003465,
-    "sl": 0.003194,
-    "riskPct": 7.8,
-    "tp1": 0.003736,
-    "tp2": 0.004007,
-    "exit": 0.003322,
-    "exitReason": "到期平仓 -0.53R",
-    "holdBars": 5,
-    "mfeR": 0,
-    "maeR": -0.6,
-    "maxR": 0,
-    "finalR": -0.53
    }
   ]
  }
