@@ -1,6 +1,6 @@
 {
- "generated_at": 1798748103,
- "generated_str": "01-01 04:15",
+ "generated_at": 1798751703,
+ "generated_str": "01-01 05:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -299,7 +299,7 @@
    "q": 10,
    "r1h": -0.028427,
    "r4h": 0.050157,
-   "r24h": null
+   "r24h": 0.033074
   },
   {
    "sym": "ZAMA",
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1798747502814,
+  "updated": 1798751102525,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
