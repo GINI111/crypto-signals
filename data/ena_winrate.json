@@ -1,6 +1,6 @@
 {
- "generated_at": 1798686903,
- "generated_str": "12-31 11:15",
+ "generated_at": 1798690504,
+ "generated_str": "12-31 12:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -22,11 +22,11 @@
    "avg24h": 1.58
   },
   "PRE_ENTRY": {
-   "n": 1044,
-   "rate1h": 43,
-   "avg1h": -0.19,
+   "n": 1045,
+   "rate1h": 44,
+   "avg1h": -0.18,
    "rate4h": 43,
-   "avg4h": -0.31,
+   "avg4h": -0.3,
    "rate24h": 42,
    "avg24h": -0.82
   },
@@ -41,6 +41,16 @@
   }
  },
  "recent": [
+  {
+   "sym": "DASH",
+   "type": "PRE_ENTRY",
+   "ts": 1798685258,
+   "px": 35.72,
+   "q": 9.5,
+   "r1h": 0.012318,
+   "r4h": null,
+   "r24h": null
+  },
   {
    "sym": "UNI",
    "type": "PRE_ENTRY",
@@ -118,7 +128,7 @@
    "px": 0.0647,
    "q": 8.5,
    "r1h": 0.01391,
-   "r4h": null,
+   "r4h": -0.01391,
    "r24h": null
   },
   {
@@ -128,7 +138,7 @@
    "px": 2.568,
    "q": 9,
    "r1h": 0.017523,
-   "r4h": null,
+   "r4h": 0.029206,
    "r24h": null
   },
   {
@@ -138,7 +148,7 @@
    "px": 34.28,
    "q": 8,
    "r1h": 0.027713,
-   "r4h": null,
+   "r4h": 0.055718,
    "r24h": null
   },
   {
@@ -330,20 +340,10 @@
    "r1h": -0.026187,
    "r4h": -0.025368,
    "r24h": null
-  },
-  {
-   "sym": "NEAR",
-   "type": "PRE_ENTRY",
-   "ts": 1798628154,
-   "px": 2.405,
-   "q": 9,
-   "r1h": 0.013721,
-   "r4h": 0.026611,
-   "r24h": null
   }
  ],
  "replay": {
-  "updated": 1798686305472,
+  "updated": 1798689904705,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
@@ -363,7 +363,7 @@
     "avgHoldMin": 125
    },
    "PRE_ENTRY": {
-    "n": 801,
+    "n": 804,
     "winRate": 44,
     "avgR": -0.01,
     "avgMfe": 0.32,
@@ -380,6 +380,60 @@
    }
   },
   "last": [
+   {
+    "sym": "DASH",
+    "type": "PRE_ENTRY",
+    "ts": 1798685258,
+    "q": 9.5,
+    "entry": 35.72,
+    "sl": 32.21,
+    "riskPct": 9.8,
+    "tp1": 39.23,
+    "tp2": 42.74,
+    "exit": 36.16,
+    "exitReason": "到期平仓 +0.13R",
+    "holdBars": 5,
+    "mfeR": 0.16,
+    "maeR": -0.13,
+    "maxR": 0.16,
+    "finalR": 0.13
+   },
+   {
+    "sym": "UNI",
+    "type": "PRE_ENTRY",
+    "ts": 1798682984,
+    "q": 9.5,
+    "entry": 4.992,
+    "sl": 4.671821,
+    "riskPct": 6.4,
+    "tp1": 5.312179,
+    "tp2": 5.632357,
+    "exit": 5.014,
+    "exitReason": "到期平仓 +0.07R",
+    "holdBars": 6,
+    "mfeR": 0.11,
+    "maeR": -0.05,
+    "maxR": 0.11,
+    "finalR": 0.07
+   },
+   {
+    "sym": "NEAR",
+    "type": "PRE_ENTRY",
+    "ts": 1798682565,
+    "q": 9,
+    "entry": 2.629,
+    "sl": 2.411679,
+    "riskPct": 8.3,
+    "tp1": 2.846321,
+    "tp2": 3.063643,
+    "exit": 2.666,
+    "exitReason": "到期平仓 +0.17R",
+    "holdBars": 6,
+    "mfeR": 0.23,
+    "maeR": -0.09,
+    "maxR": 0.23,
+    "finalR": 0.17
+   },
    {
     "sym": "STRK",
     "type": "PRE_ENTRY",
@@ -469,60 +523,6 @@
     "maeR": -0.11,
     "maxR": 0.17,
     "finalR": -0.06
-   },
-   {
-    "sym": "ARKM",
-    "type": "PRE_ENTRY",
-    "ts": 1798675567,
-    "q": 8.5,
-    "entry": 0.0647,
-    "sl": 0.059786,
-    "riskPct": 7.6,
-    "tp1": 0.069614,
-    "tp2": 0.074529,
-    "exit": 0.069942,
-    "exitReason": "止损 +1.07R",
-    "holdBars": 2,
-    "mfeR": 1.81,
-    "maeR": -0.26,
-    "maxR": 1.81,
-    "finalR": 1.05
-   },
-   {
-    "sym": "NEAR",
-    "type": "PRE_ENTRY",
-    "ts": 1798675549,
-    "q": 9,
-    "entry": 2.568,
-    "sl": 2.384643,
-    "riskPct": 7.1,
-    "tp1": 2.751357,
-    "tp2": 2.934714,
-    "exit": 2.631,
-    "exitReason": "到期平仓 +0.34R",
-    "holdBars": 6,
-    "mfeR": 0.44,
-    "maeR": -0.07,
-    "maxR": 0.44,
-    "finalR": 0.34
-   },
-   {
-    "sym": "DASH",
-    "type": "PRE_ENTRY",
-    "ts": 1798675353,
-    "q": 8,
-    "entry": 34.28,
-    "sl": 32.229286,
-    "riskPct": 6,
-    "tp1": 36.330714,
-    "tp2": 38.381429,
-    "exit": 35.54,
-    "exitReason": "到期平仓 +0.61R",
-    "holdBars": 6,
-    "mfeR": 0.69,
-    "maeR": 0,
-    "maxR": 0.69,
-    "finalR": 0.61
    }
   ]
  }
