@@ -1,6 +1,6 @@
 {
- "generated_at": 1798776903,
- "generated_str": "01-01 12:15",
+ "generated_at": 1798780503,
+ "generated_str": "01-01 13:15",
  "source": "ena_signals.jsonl",
  "types": {
   "BREAKOUT": {
@@ -129,7 +129,7 @@
    "q": 9.5,
    "r1h": 0.031609,
    "r4h": -0.004692,
-   "r24h": null
+   "r24h": -0.011853
   },
   {
    "sym": "NEAR",
@@ -139,7 +139,7 @@
    "q": 9,
    "r1h": -0.003421,
    "r4h": 0.00076,
-   "r24h": null
+   "r24h": -0.042569
   },
   {
    "sym": "DASH",
@@ -343,7 +343,7 @@
   }
  ],
  "replay": {
-  "updated": 1798776302718,
+  "updated": 1798779901933,
   "source": "ena_signals.jsonl",
   "stats": {
    "BREAKOUT": {
